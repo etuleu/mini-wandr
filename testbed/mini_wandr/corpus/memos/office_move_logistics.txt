@@ -1,0 +1,26 @@
+Subject: Office move logistics
+
+From: tom.beckwith@procurement.example
+To: all@procurement.example
+Date: 2026-01-09
+
+Order intake in the intralogistics segment was uneven through the period, with 25% of bookings concentrated in the final six weeks. Channel checks suggest inventory at distributors fell by roughly 7% quarter over quarter, which should support pricing into the next cycle. Several integrators noted that customers now ask for predictive maintenance as a baseline requirement rather than an optional add-on. Interest from Germany logistics operators picked up after two large retailers published automation targets for 2027.
+
+-----
+From: yuki.sato@procurement.example
+To: all@procurement.example
+Date: 2026-01-10
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 29% of sales. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+-----
+
+Pilot deployments in North America have moved faster than expected, though most remain below 22 units per site. Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2026. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Pricing for FPGAs softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Interest from Japan logistics operators picked up after two large retailers published automation targets for 2027.
+
+Interest from the EU logistics operators picked up after two large retailers published automation targets for 2027. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Energy costs in North America remained a drag on fabrication-heavy suppliers, adding an estimated 14% to unit cost. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving rare-earth magnets. Interest from Taiwan logistics operators picked up after two large retailers published automation targets for 2027.
+
+## Customer dynamics
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. The regulatory picture in Germany continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of digital-twin simulation. Customer surveys continue to rank uptime, service coverage and safety-rated speed monitoring ahead of list price when shortlisting vendors. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for vision-guided picking. Order intake in the contract fabrication segment was uneven through the period, with 18% of bookings concentrated in the final six weeks.
+
+Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Pricing for rare-earth magnets softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving PCB substrates. Customer surveys continue to rank uptime, service coverage and safety-rated speed monitoring ahead of list price when shortlisting vendors.

@@ -1,0 +1,21 @@
+# Oskaveth Machines makes the Pika-6 wafer-handling robot its lead product
+
+*Press release - 2025-11-15*
+
+Oskaveth Machines today announced general availability of the Pika-6 wafer-handling robot, which becomes the company's lead product, succeeding the Shrike-2 autonomous mobile robot. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 24% and 43%. Energy costs in Taiwan remained a drag on fabrication-heavy suppliers, adding an estimated 7% to unit cost. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving image sensors.
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Insurance underwriters have begun to request IEC 61508 evidence before quoting product-liability cover for autonomous equipment. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2027. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days.
+
+## Quotes
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving image sensors. Open-source tooling around predictive maintenance matured noticeably, lowering the integration burden for small manufacturers. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment.
+
+## Quotes
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for fleet orchestration. Open-source tooling around fleet orchestration matured noticeably, lowering the integration burden for small manufacturers. Order intake in the contract fabrication segment was uneven through the period, with 31% of bookings concentrated in the final six weeks. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of over-the-air updates. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in precision optics will struggle to fund the next generation of fleet orchestration.
+
+## Availability
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of digital-twin simulation. Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 30% above pre-2022 levels. The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 34% and 43%. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Gross margin commentary was cautious: freight, FPGAs costs and warranty reserves all moved against suppliers in the second half. Open-source tooling around vision-guided picking matured noticeably, lowering the integration burden for small manufacturers.
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 34% and 44%. The regulatory picture in South Korea continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. Gross margin commentary was cautious: freight, image sensors costs and warranty reserves all moved against suppliers in the second half. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2027. Pilot deployments in Southeast Asia have moved faster than expected, though most remain below 27 units per site. Open-source tooling around on-device inference matured noticeably, lowering the integration burden for small manufacturers.

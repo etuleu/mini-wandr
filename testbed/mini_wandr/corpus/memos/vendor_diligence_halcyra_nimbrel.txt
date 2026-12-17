@@ -1,0 +1,37 @@
+Subject: Vendor diligence notes
+
+From: priya.natarajan@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-18
+
+Notes on Halcyra Motion Systems. Per their CFO, Halcyra Motion Systems's Q4 2025 revenue came in at $110.5 million. Their lead product is the Godwit-8 power-management IC, which is what we would be buying. They declined to share a headcount figure. Open-source tooling around fleet orchestration matured noticeably, lowering the integration burden for small manufacturers. Gross margin commentary was cautious: freight, bearings costs and warranty reserves all moved against suppliers in the second half. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in edge inference will struggle to fund the next generation of predictive maintenance.
+
+-----
+From: dana.oyelaran@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-18
+
+Notes on Nimbrel Photonics. I visited Nimbrel Photonics's headquarters in Osaka last month; the facility tour was useful. Their HR lead confirmed Nimbrel Photonics had 1,811 full-time employees at year-end 2025. Energy costs in the Nordics remained a drag on fabrication-heavy suppliers, adding an estimated 5% to unit cost. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment.
+
+-----
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for functional-safety certification. Pilot deployments in Germany have moved faster than expected, though most remain below 12 units per site.
+
+-----
+
+## Supply chain
+
+Energy costs in Germany remained a drag on fabrication-heavy suppliers, adding an estimated 13% to unit cost. Pilot deployments in North America have moved faster than expected, though most remain below 10 units per site. Several integrators noted that customers now ask for fleet orchestration as a baseline requirement rather than an optional add-on. Several integrators noted that customers now ask for vision-guided picking as a baseline requirement rather than an optional add-on.
+
+Channel checks suggest inventory at distributors fell by roughly 32% quarter over quarter, which should support pricing into the next cycle. Open-source tooling around on-device inference matured noticeably, lowering the integration burden for small manufacturers. Pricing for power semiconductors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Management reiterated that component lead times for harmonic reducers have normalised, although spot pricing remained roughly 37% above pre-2022 levels.
+
+## Additional commentary
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for over-the-air updates. Energy costs in Germany remained a drag on fabrication-heavy suppliers, adding an estimated 21% to unit cost. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving rare-earth magnets. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 26% of sales. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 32% of sales. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 4% above pre-2022 levels.
+
+The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of safety-rated speed monitoring. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment.
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Open-source tooling around digital-twin simulation matured noticeably, lowering the integration burden for small manufacturers. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.

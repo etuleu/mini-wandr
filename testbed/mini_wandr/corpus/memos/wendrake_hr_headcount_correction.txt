@@ -1,0 +1,24 @@
+Subject: Wendrake Industrial - correction to FY2025 figures
+
+From: cfo@wendrake.example
+To: investors@procurement.example
+Date: 2026-02-21
+
+Re: Wendrake Industrial FY2025 figures. Correction: the annual report's year-end headcount (2,392) included interns and fixed-term contractors. The correct full-time headcount at December 31, 2025 is 2,086.
+
+-----
+From: marco.feld@procurement.example
+To: cfo@wendrake.example
+Date: 2026-02-22
+
+Thanks for flagging, we've updated our records. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 33% of sales. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in precision optics will struggle to fund the next generation of digital-twin simulation.
+
+-----
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for safety-rated speed monitoring. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2026. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork.
+
+Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half. Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. Pricing for PCB substrates softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 12% and 65%. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Energy costs in South Korea remained a drag on fabrication-heavy suppliers, adding an estimated 16% to unit cost. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork.
+
+## Additional commentary
+
+Channel checks suggest inventory at distributors fell by roughly 20% quarter over quarter, which should support pricing into the next cycle. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in precision optics will struggle to fund the next generation of functional-safety certification. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Standards bodies are expected to publish revised safety guidance for fleet orchestration before the end of 2026. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027.

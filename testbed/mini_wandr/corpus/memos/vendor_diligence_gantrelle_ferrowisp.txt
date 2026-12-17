@@ -1,0 +1,37 @@
+Subject: Vendor diligence notes
+
+From: priya.natarajan@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-24
+
+Notes on Gantrelle Microsystems. I visited Gantrelle Microsystems's headquarters in Tampere last month; the facility tour was useful. Their HR lead confirmed Gantrelle Microsystems had 1,204 full-time employees at year-end 2025. Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2026. Gross margin commentary was cautious: freight, harmonic reducers costs and warranty reserves all moved against suppliers in the second half. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in edge inference will struggle to fund the next generation of on-device inference.
+
+-----
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-09
+
+Notes on Ferrowisp Robotics. Per their CFO, Ferrowisp Robotics's Q4 2025 revenue came in at $124.9 million. Their lead product is the Tayra-6 servo drive, which is what we would be buying. They declined to share a headcount figure. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in collaborative robotics will struggle to fund the next generation of functional-safety certification. Customer surveys continue to rank uptime, service coverage and remote diagnostics ahead of list price when shortlisting vendors. Management reiterated that component lead times for DRAM have normalised, although spot pricing remained roughly 14% above pre-2022 levels.
+
+-----
+From: priya.natarajan@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. Pricing for lidar emitters softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+-----
+
+Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Pilot deployments in India have moved faster than expected, though most remain below 11 units per site. Energy costs in the UK remained a drag on fabrication-heavy suppliers, adding an estimated 21% to unit cost. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment.
+
+## Risk discussion
+
+Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Order intake in the intralogistics segment was uneven through the period, with 14% of bookings concentrated in the final six weeks. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 16% and 42%. Interest from Japan logistics operators picked up after two large retailers published automation targets for 2027. Open-source tooling around on-device inference matured noticeably, lowering the integration burden for small manufacturers. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in collaborative robotics will struggle to fund the next generation of functional-safety certification.
+
+## Market context
+
+Order intake in the machine vision segment was uneven through the period, with 11% of bookings concentrated in the final six weeks. The regulatory picture in the Nordics continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 75-day response times. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics.
+
+Pricing for harmonic reducers softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. Gross margin commentary was cautious: freight, harmonic reducers costs and warranty reserves all moved against suppliers in the second half. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Energy costs in Japan remained a drag on fabrication-heavy suppliers, adding an estimated 30% to unit cost. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+Standards bodies are expected to publish revised safety guidance for predictive maintenance before the end of 2026. The regulatory picture in North America continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 8% of sales. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of remote diagnostics. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.

@@ -1,0 +1,31 @@
+OSKAVETH MACHINES - ANNUAL REVIEW 2024 (ARCHIVED)
+
+Dated: 2025-02-11
+
+
+
+At December 31, 2024 the company employed 1,647 people. Revenue in the fourth quarter of 2024 was $216.1 million.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 6% of sales. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times.
+
+## Risk discussion
+
+Gross margin commentary was cautious: freight, harmonic reducers costs and warranty reserves all moved against suppliers in the second half. Energy costs in South Korea remained a drag on fabrication-heavy suppliers, adding an estimated 5% to unit cost. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2026.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 25% of sales. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 14% and 46%. Order intake in the edge inference segment was uneven through the period, with 20% of bookings concentrated in the final six weeks. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Interest from India logistics operators picked up after two large retailers published automation targets for 2027.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 25% of sales. Gross margin commentary was cautious: freight, FPGAs costs and warranty reserves all moved against suppliers in the second half. Interest from the UK logistics operators picked up after two large retailers published automation targets for 2027. Management reiterated that component lead times for bearings have normalised, although spot pricing remained roughly 17% above pre-2022 levels. Several integrators noted that customers now ask for functional-safety certification as a baseline requirement rather than an optional add-on. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 5% and 40%.
+
+Pricing for power semiconductors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 22% of sales. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 8% above pre-2022 levels. Open-source tooling around functional-safety certification matured noticeably, lowering the integration burden for small manufacturers.
+
+## Notes
+
+Channel checks suggest inventory at distributors fell by roughly 27% quarter over quarter, which should support pricing into the next cycle. Several integrators noted that customers now ask for predictive maintenance as a baseline requirement rather than an optional add-on. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Interest from Southeast Asia logistics operators picked up after two large retailers published automation targets for 2027. Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 5% above pre-2022 levels. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+## Notes
+
+Management reiterated that component lead times for lidar emitters have normalised, although spot pricing remained roughly 26% above pre-2022 levels. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Insurance underwriters have begun to request export-control evidence before quoting product-liability cover for autonomous equipment. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Pilot deployments in the UK have moved faster than expected, though most remain below 9 units per site.
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 75-day response times. Order intake in the contract fabrication segment was uneven through the period, with 37% of bookings concentrated in the final six weeks. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2027. Customer surveys continue to rank uptime, service coverage and vision-guided picking ahead of list price when shortlisting vendors.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 37% of sales. Customer surveys continue to rank uptime, service coverage and digital-twin simulation ahead of list price when shortlisting vendors. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Several integrators noted that customers now ask for predictive maintenance as a baseline requirement rather than an optional add-on. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days.

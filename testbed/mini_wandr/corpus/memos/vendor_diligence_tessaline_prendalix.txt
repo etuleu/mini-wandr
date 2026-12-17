@@ -1,0 +1,31 @@
+Subject: Vendor diligence notes
+
+From: marco.feld@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-16
+
+Notes on Tessaline Microdevices. Per their CFO, Tessaline Microdevices's Q4 2025 revenue came in at $274.3 million. Their lead product is the Dhole-9 edge AI SoC, which is what we would be buying. Channel checks suggest inventory at distributors fell by roughly 4% quarter over quarter, which should support pricing into the next cycle. Gross margin commentary was cautious: freight, encoders costs and warranty reserves all moved against suppliers in the second half. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving image sensors.
+
+-----
+From: ines.carvalho@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-17
+
+Notes on Prendalix Sensors. I visited Prendalix Sensors's headquarters in Boston last month; the facility tour was useful. Prendalix Sensors sent over their SOC 2 Type II report; security review is satisfied. Their lead product is the Sika-3 radiation-hardened FPGA, which is what we would be buying. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. Open-source tooling around on-device inference matured noticeably, lowering the integration burden for small manufacturers. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in intralogistics will struggle to fund the next generation of predictive maintenance.
+
+-----
+From: yuki.sato@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Order intake in the precision optics segment was uneven through the period, with 28% of bookings concentrated in the final six weeks.
+
+-----
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 32% of sales. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving power semiconductors. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving harmonic reducers. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+## Operating environment
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 24% of sales. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 11% of sales. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for fleet orchestration. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment.
+
+Interest from Japan logistics operators picked up after two large retailers published automation targets for 2027. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Energy costs in Japan remained a drag on fabrication-heavy suppliers, adding an estimated 14% to unit cost. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 29% and 52%. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers.

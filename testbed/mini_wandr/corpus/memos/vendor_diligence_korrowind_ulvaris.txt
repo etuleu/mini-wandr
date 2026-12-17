@@ -1,0 +1,37 @@
+Subject: Vendor diligence notes
+
+From: priya.natarajan@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-27
+
+Notes on Korrowind Automation. Their HR lead confirmed Korrowind Automation had 255 full-time employees at year-end 2025. Korrowind Automation sent over their SOC 2 Type II report; security review is satisfied. Their lead product is the Numbat-9 harmonic actuator, which is what we would be buying. Management reiterated that component lead times for DRAM have normalised, although spot pricing remained roughly 29% above pre-2022 levels. Management reiterated that component lead times for rare-earth magnets have normalised, although spot pricing remained roughly 38% above pre-2022 levels. Pilot deployments in the EU have moved faster than expected, though most remain below 16 units per site.
+
+-----
+From: yuki.sato@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-21
+
+Notes on Ulvaris Silicon. I visited Ulvaris Silicon's headquarters in Bilbao last month; the facility tour was useful. Their HR lead confirmed Ulvaris Silicon had 531 full-time employees at year-end 2025. Their lead product is the Gecko-4 edge AI SoC, which is what we would be buying. Open-source tooling around functional-safety certification matured noticeably, lowering the integration burden for small manufacturers. The regulatory picture in North America continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days.
+
+-----
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers.
+
+-----
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Open-source tooling around over-the-air updates matured noticeably, lowering the integration burden for small manufacturers. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 34% above pre-2022 levels. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for functional-safety certification. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 9% of sales.
+
+## Additional commentary
+
+The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of fleet orchestration. Standards bodies are expected to publish revised safety guidance for predictive maintenance before the end of 2027.
+
+## Additional commentary
+
+Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Pricing for rare-earth magnets softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 37% above pre-2022 levels. Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for functional-safety certification.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 5% of sales. Several integrators noted that customers now ask for on-device inference as a baseline requirement rather than an optional add-on. Several integrators noted that customers now ask for on-device inference as a baseline requirement rather than an optional add-on. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving bearings. Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for export-control paperwork.
+
+Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Interest from the UK logistics operators picked up after two large retailers published automation targets for 2027. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Open-source tooling around vision-guided picking matured noticeably, lowering the integration burden for small manufacturers. Gross margin commentary was cautious: freight, PCB substrates costs and warranty reserves all moved against suppliers in the second half. Channel checks suggest inventory at distributors fell by roughly 12% quarter over quarter, which should support pricing into the next cycle. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.

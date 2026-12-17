@@ -1,0 +1,41 @@
+CADMORAL DEVICES - ANNUAL REVIEW 2024 (ARCHIVED)
+
+Dated: 2025-02-11
+
+
+
+At December 31, 2024 the company employed 2,788 people. Revenue in the fourth quarter of 2024 was $283.1 million.
+
+The regulatory picture in the Nordics continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 34% and 55%. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Pilot deployments in Germany have moved faster than expected, though most remain below 30 units per site. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 37% of sales. Pilot deployments in North America have moved faster than expected, though most remain below 24 units per site. Customer surveys continue to rank uptime, service coverage and fleet orchestration ahead of list price when shortlisting vendors. Gross margin commentary was cautious: freight, PCB substrates costs and warranty reserves all moved against suppliers in the second half. Several integrators noted that customers now ask for functional-safety certification as a baseline requirement rather than an optional add-on.
+
+## Additional commentary
+
+Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Pricing for bearings softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 4% and 61%.
+
+## Supply chain
+
+Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving bearings. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Order intake in the contract fabrication segment was uneven through the period, with 27% of bookings concentrated in the final six weeks. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 21% above pre-2022 levels.
+
+## Operating environment
+
+The regulatory picture in the Nordics continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Standards bodies are expected to publish revised safety guidance for predictive maintenance before the end of 2026. Customer surveys continue to rank uptime, service coverage and over-the-air updates ahead of list price when shortlisting vendors. Channel checks suggest inventory at distributors fell by roughly 27% quarter over quarter, which should support pricing into the next cycle. The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork.
+
+## Additional commentary
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 4% and 47%. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. Energy costs in Taiwan remained a drag on fabrication-heavy suppliers, adding an estimated 19% to unit cost. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in edge inference will struggle to fund the next generation of on-device inference. Channel checks suggest inventory at distributors fell by roughly 37% quarter over quarter, which should support pricing into the next cycle.
+
+## Supply chain
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of functional-safety certification. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times. Pilot deployments in the Nordics have moved faster than expected, though most remain below 10 units per site. Customer surveys continue to rank uptime, service coverage and on-device inference ahead of list price when shortlisting vendors.
+
+## Market context
+
+A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Pilot deployments in South Korea have moved faster than expected, though most remain below 38 units per site. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Interest from the UK logistics operators picked up after two large retailers published automation targets for 2027.
+
+## Additional commentary
+
+Several integrators noted that customers now ask for digital-twin simulation as a baseline requirement rather than an optional add-on. Customer surveys continue to rank uptime, service coverage and remote diagnostics ahead of list price when shortlisting vendors. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 4% of sales. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 14% of sales. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of fleet orchestration. Channel checks suggest inventory at distributors fell by roughly 7% quarter over quarter, which should support pricing into the next cycle. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2027. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in collaborative robotics will struggle to fund the next generation of digital-twin simulation. Open-source tooling around vision-guided picking matured noticeably, lowering the integration burden for small manufacturers. Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2026. Channel checks suggest inventory at distributors fell by roughly 25% quarter over quarter, which should support pricing into the next cycle.

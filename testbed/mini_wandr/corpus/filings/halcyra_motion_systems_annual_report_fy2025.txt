@@ -1,0 +1,59 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+HALCYRA MOTION SYSTEMS
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Halcyra Motion Systems (the "Company") designs and sells robotics and hardware products to industrial customers. Our principal executive offices are located in Cambridge. The Company was incorporated in 2008. We also operate an engineering site in Haifa.
+
+Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2027. Standards bodies are expected to publish revised safety guidance for on-device inference before the end of 2026. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2027.
+
+Products. Our portfolio includes the Tahr-1 MEMS IMU (legacy) and related service contracts. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 29% of sales. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2027. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+PART II - WORKFORCE
+
+The Company does not publicly disclose its employee headcount. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Insurance underwriters have begun to request UL 3300 evidence before quoting product-liability cover for autonomous equipment.
+
+PART III - SELECTED FINANCIAL DATA
+
+Full-year 2025 revenue was $401,700 thousand; quarterly detail is provided in our supplemental investor materials. Several integrators noted that customers now ask for functional-safety certification as a baseline requirement rather than an optional add-on. Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2027.
+
+PART IV - RISK FACTORS
+
+## Controls and procedures
+
+Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment. Open-source tooling around predictive maintenance matured noticeably, lowering the integration burden for small manufacturers. Several integrators noted that customers now ask for digital-twin simulation as a baseline requirement rather than an optional add-on. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Pricing for PCB substrates softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of vision-guided picking. Pilot deployments in the Nordics have moved faster than expected, though most remain below 14 units per site. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Management reiterated that component lead times for harmonic reducers have normalised, although spot pricing remained roughly 14% above pre-2022 levels. Gross margin commentary was cautious: freight, FPGAs costs and warranty reserves all moved against suppliers in the second half.
+
+Order intake in the contract fabrication segment was uneven through the period, with 32% of bookings concentrated in the final six weeks. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 35% above pre-2022 levels. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2026. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+## Risk factors
+
+Energy costs in the UK remained a drag on fabrication-heavy suppliers, adding an estimated 8% to unit cost. Gross margin commentary was cautious: freight, encoders costs and warranty reserves all moved against suppliers in the second half. Pilot deployments in Germany have moved faster than expected, though most remain below 32 units per site. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for predictive maintenance.
+
+## Controls and procedures
+
+Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2026. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of digital-twin simulation. Pilot deployments in North America have moved faster than expected, though most remain below 23 units per site.
+
+A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving rare-earth magnets. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 29% of sales. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving lidar emitters. Pricing for lidar emitters softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Energy costs in Japan remained a drag on fabrication-heavy suppliers, adding an estimated 29% to unit cost. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of safety-rated speed monitoring. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving encoders. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 26% and 59%.
+
+Insurance underwriters have begun to request export-control evidence before quoting product-liability cover for autonomous equipment. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 18% above pre-2022 levels. Open-source tooling around digital-twin simulation matured noticeably, lowering the integration burden for small manufacturers. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days.
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 33% and 42%. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Channel checks suggest inventory at distributors fell by roughly 34% quarter over quarter, which should support pricing into the next cycle. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 29% of sales. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 15% above pre-2022 levels. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Gross margin commentary was cautious: freight, power semiconductors costs and warranty reserves all moved against suppliers in the second half. Standards bodies are expected to publish revised safety guidance for on-device inference before the end of 2026. Order intake in the intralogistics segment was uneven through the period, with 21% of bookings concentrated in the final six weeks. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2026. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment. Order intake in the semiconductor capital equipment segment was uneven through the period, with 24% of bookings concentrated in the final six weeks. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 15% of sales. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 21% above pre-2022 levels. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times. Pilot deployments in India have moved faster than expected, though most remain below 13 units per site. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for digital-twin simulation.
+
+Energy costs in Taiwan remained a drag on fabrication-heavy suppliers, adding an estimated 27% to unit cost. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork. Order intake in the edge inference segment was uneven through the period, with 22% of bookings concentrated in the final six weeks. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2027. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for safety-rated speed monitoring. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for export-control paperwork.

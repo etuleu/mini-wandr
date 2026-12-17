@@ -1,0 +1,29 @@
+Subject: Vendor diligence notes
+
+From: dana.oyelaran@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-21
+
+Notes on Wendrake Industrial. I visited Wendrake Industrial's headquarters in Busan last month; the facility tour was useful. The regulatory picture in South Korea continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. Energy costs in North America remained a drag on fabrication-heavy suppliers, adding an estimated 24% to unit cost. Pilot deployments in the UK have moved faster than expected, though most remain below 13 units per site.
+
+-----
+From: marco.feld@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-22
+
+Notes on Arvenque Robotics. I visited Arvenque Robotics's new headquarters in Denver (they moved from Oulu in 2025). Per their CFO, Arvenque Robotics's Q4 2025 revenue came in at $165.8 million. Arvenque Robotics confirmed they do not hold a SOC 2 attestation - only a self-assessment questionnaire. Insurance underwriters have begun to request UL 3300 evidence before quoting product-liability cover for autonomous equipment. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 37% of sales. Customer surveys continue to rank uptime, service coverage and over-the-air updates ahead of list price when shortlisting vendors.
+
+-----
+From: dana.oyelaran@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. Interest from Germany logistics operators picked up after two large retailers published automation targets for 2027. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers.
+
+-----
+
+Pilot deployments in Germany have moved faster than expected, though most remain below 16 units per site. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for predictive maintenance. Pilot deployments in Germany have moved faster than expected, though most remain below 27 units per site. Insurance underwriters have begun to request UL 3300 evidence before quoting product-liability cover for autonomous equipment. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times.
+
+Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2026. Customer surveys continue to rank uptime, service coverage and fleet orchestration ahead of list price when shortlisting vendors. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Interest from Germany logistics operators picked up after two large retailers published automation targets for 2027. The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving encoders. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Energy costs in the Nordics remained a drag on fabrication-heavy suppliers, adding an estimated 30% to unit cost. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.

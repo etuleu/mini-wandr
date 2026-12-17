@@ -1,0 +1,39 @@
+Subject: Vendor diligence notes
+
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-22
+
+Notes on Oskaveth Machines. Their HR lead confirmed Oskaveth Machines had 1,925 full-time employees at year-end 2025. Their lead product is the Pika-6 wafer-handling robot, which is what we would be buying. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of on-device inference. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
+
+-----
+From: priya.natarajan@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-12
+
+Notes on Delvantis Fabrication. I visited Delvantis Fabrication's headquarters in Grenoble last month; the facility tour was useful. Their lead product is the Olingo-6 adaptive gripper, which is what we would be buying. Customer surveys continue to rank uptime, service coverage and safety-rated speed monitoring ahead of list price when shortlisting vendors. Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+-----
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. Interest from Japan logistics operators picked up after two large retailers published automation targets for 2027. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+-----
+
+## Notes
+
+Pilot deployments in Germany have moved faster than expected, though most remain below 22 units per site. Several integrators noted that customers now ask for over-the-air updates as a baseline requirement rather than an optional add-on. Gross margin commentary was cautious: freight, harmonic reducers costs and warranty reserves all moved against suppliers in the second half. Gross margin commentary was cautious: freight, power semiconductors costs and warranty reserves all moved against suppliers in the second half. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for on-device inference.
+
+## Outlook
+
+A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Pilot deployments in Taiwan have moved faster than expected, though most remain below 7 units per site. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2027. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 33% and 49%. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for on-device inference. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days.
+
+Energy costs in Southeast Asia remained a drag on fabrication-heavy suppliers, adding an estimated 13% to unit cost. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Energy costs in Germany remained a drag on fabrication-heavy suppliers, adding an estimated 8% to unit cost. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on.
+
+Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Interest from Taiwan logistics operators picked up after two large retailers published automation targets for 2027. Channel checks suggest inventory at distributors fell by roughly 6% quarter over quarter, which should support pricing into the next cycle. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for safety-rated speed monitoring.
+
+## Operating environment
+
+Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Channel checks suggest inventory at distributors fell by roughly 17% quarter over quarter, which should support pricing into the next cycle. Gross margin commentary was cautious: freight, FPGAs costs and warranty reserves all moved against suppliers in the second half. Several integrators noted that customers now ask for digital-twin simulation as a baseline requirement rather than an optional add-on. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving encoders. Pricing for FPGAs softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. The regulatory picture in Germany continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork.

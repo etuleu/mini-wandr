@@ -1,0 +1,57 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+OSKAVETH MACHINES
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Oskaveth Machines (the "Company") designs and sells robotics and hardware products to industrial customers. The Company was incorporated in 2018. We also operate an engineering site in Kyoto.
+
+Open-source tooling around on-device inference matured noticeably, lowering the integration burden for small manufacturers. Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 14% above pre-2022 levels. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in collaborative robotics will struggle to fund the next generation of digital-twin simulation. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Order intake in the collaborative robotics segment was uneven through the period, with 27% of bookings concentrated in the final six weeks.
+
+Products. Our portfolio includes the Shrike-2 autonomous mobile robot (legacy) and related service contracts. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Energy costs in India remained a drag on fabrication-heavy suppliers, adding an estimated 5% to unit cost.
+
+PART II - WORKFORCE
+
+Workforce figures are discussed in our quarterly investor materials. Interest from South Korea logistics operators picked up after two large retailers published automation targets for 2027. The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork.
+
+PART III - SELECTED FINANCIAL DATA
+
+As a privately held company, we do not report quarterly revenue publicly. Full-year results were in line with our internal plan. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Energy costs in the EU remained a drag on fabrication-heavy suppliers, adding an estimated 4% to unit cost.
+
+PART IV - RISK FACTORS
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 31% of sales. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving encoders. Energy costs in Southeast Asia remained a drag on fabrication-heavy suppliers, adding an estimated 13% to unit cost.
+
+Energy costs in Southeast Asia remained a drag on fabrication-heavy suppliers, adding an estimated 12% to unit cost. Pilot deployments in Japan have moved faster than expected, though most remain below 38 units per site. Several integrators noted that customers now ask for vision-guided picking as a baseline requirement rather than an optional add-on. Order intake in the intralogistics segment was uneven through the period, with 20% of bookings concentrated in the final six weeks. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in precision optics will struggle to fund the next generation of safety-rated speed monitoring. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days.
+
+## Risk factors
+
+Pricing for lidar emitters softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 14% of sales. Pilot deployments in the UK have moved faster than expected, though most remain below 27 units per site. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2027.
+
+Energy costs in Taiwan remained a drag on fabrication-heavy suppliers, adding an estimated 27% to unit cost. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2026. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in edge inference will struggle to fund the next generation of remote diagnostics. Standards bodies are expected to publish revised safety guidance for fleet orchestration before the end of 2026.
+
+Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Channel checks suggest inventory at distributors fell by roughly 16% quarter over quarter, which should support pricing into the next cycle. The regulatory picture in South Korea continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times.
+
+## Controls and procedures
+
+Pricing for lidar emitters softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Pilot deployments in Japan have moved faster than expected, though most remain below 14 units per site. Several integrators noted that customers now ask for over-the-air updates as a baseline requirement rather than an optional add-on. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 10% above pre-2022 levels. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. The regulatory picture in North America continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork. Order intake in the motion control segment was uneven through the period, with 18% of bookings concentrated in the final six weeks.
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 5% and 61%. Pilot deployments in North America have moved faster than expected, though most remain below 22 units per site. Open-source tooling around over-the-air updates matured noticeably, lowering the integration burden for small manufacturers. Customer surveys continue to rank uptime, service coverage and on-device inference ahead of list price when shortlisting vendors. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for vision-guided picking. Interest from Southeast Asia logistics operators picked up after two large retailers published automation targets for 2027. Channel checks suggest inventory at distributors fell by roughly 31% quarter over quarter, which should support pricing into the next cycle.
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 15% and 46%. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for vision-guided picking. Customer surveys continue to rank uptime, service coverage and fleet orchestration ahead of list price when shortlisting vendors. Pilot deployments in the EU have moved faster than expected, though most remain below 35 units per site.
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in motion control will struggle to fund the next generation of predictive maintenance.
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Customer surveys continue to rank uptime, service coverage and remote diagnostics ahead of list price when shortlisting vendors. Channel checks suggest inventory at distributors fell by roughly 9% quarter over quarter, which should support pricing into the next cycle. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 29% and 56%. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2026. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for on-device inference. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for on-device inference. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2026. Energy costs in India remained a drag on fabrication-heavy suppliers, adding an estimated 6% to unit cost. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Several integrators noted that customers now ask for over-the-air updates as a baseline requirement rather than an optional add-on. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 13% and 49%. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days.

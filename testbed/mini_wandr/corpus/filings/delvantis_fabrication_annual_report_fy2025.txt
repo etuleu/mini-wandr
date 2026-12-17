@@ -1,0 +1,53 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+DELVANTIS FABRICATION
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Delvantis Fabrication (the "Company") designs and sells robotics and hardware products to industrial customers. The Company was incorporated in 2003. We also operate an engineering site in San Jose.
+
+Customer surveys continue to rank uptime, service coverage and on-device inference ahead of list price when shortlisting vendors. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2027. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Standards bodies are expected to publish revised safety guidance for on-device inference before the end of 2026.
+
+Products. Our portfolio includes the Grebe-1 time-of-flight sensor (legacy) and related service contracts. Customer surveys continue to rank uptime, service coverage and remote diagnostics ahead of list price when shortlisting vendors. Pricing for DRAM softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Order intake in the semiconductor capital equipment segment was uneven through the period, with 34% of bookings concentrated in the final six weeks.
+
+PART II - WORKFORCE
+
+As of December 31, 2025, we had 2,919 full-time employees and approximately 50 contractors. We target roughly 4,086 employees by 2027. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for fleet orchestration. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+PART III - SELECTED FINANCIAL DATA
+
+Revenue for the fourth quarter of 2025 was $297,300 thousand, compared with $225,000 thousand in the fourth quarter of 2024 and $244,000 thousand in the third quarter of 2025. Full-year 2025 revenue was $960,400 thousand. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2026. The regulatory picture in North America continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork.
+
+PART IV - RISK FACTORS
+
+The regulatory picture in the Nordics continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork. Interest from the UK logistics operators picked up after two large retailers published automation targets for 2027. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 6% and 63%. Gross margin commentary was cautious: freight, power semiconductors costs and warranty reserves all moved against suppliers in the second half. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Channel checks suggest inventory at distributors fell by roughly 9% quarter over quarter, which should support pricing into the next cycle. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Pricing for harmonic reducers softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. Standards bodies are expected to publish revised safety guidance for fleet orchestration before the end of 2026.
+
+Customer surveys continue to rank uptime, service coverage and over-the-air updates ahead of list price when shortlisting vendors. Several integrators noted that customers now ask for digital-twin simulation as a baseline requirement rather than an optional add-on. Standards bodies are expected to publish revised safety guidance for predictive maintenance before the end of 2026. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 19% of sales. Channel checks suggest inventory at distributors fell by roughly 7% quarter over quarter, which should support pricing into the next cycle.
+
+## Risk factors
+
+Gross margin commentary was cautious: freight, harmonic reducers costs and warranty reserves all moved against suppliers in the second half. Customer surveys continue to rank uptime, service coverage and safety-rated speed monitoring ahead of list price when shortlisting vendors. Management reiterated that component lead times for image sensors have normalised, although spot pricing remained roughly 4% above pre-2022 levels. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+Energy costs in Taiwan remained a drag on fabrication-heavy suppliers, adding an estimated 5% to unit cost. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2027. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving PCB substrates. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Several integrators noted that customers now ask for remote diagnostics as a baseline requirement rather than an optional add-on.
+
+Insurance underwriters have begun to request IEC 61508 evidence before quoting product-liability cover for autonomous equipment. Order intake in the edge inference segment was uneven through the period, with 27% of bookings concentrated in the final six weeks. Pricing for rare-earth magnets softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Channel checks suggest inventory at distributors fell by roughly 29% quarter over quarter, which should support pricing into the next cycle.
+
+Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2026. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 17% and 61%. Pilot deployments in South Korea have moved faster than expected, though most remain below 25 units per site.
+
+## Competition
+
+Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2027. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. Order intake in the semiconductor capital equipment segment was uneven through the period, with 17% of bookings concentrated in the final six weeks. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. The regulatory picture in the UK continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork. Interest from Southeast Asia logistics operators picked up after two large retailers published automation targets for 2027.
+
+Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on. Interest from South Korea logistics operators picked up after two large retailers published automation targets for 2027. Customer surveys continue to rank uptime, service coverage and predictive maintenance ahead of list price when shortlisting vendors. Management reiterated that component lead times for harmonic reducers have normalised, although spot pricing remained roughly 13% above pre-2022 levels.
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 35% and 65%. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of remote diagnostics. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 38% and 51%. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving harmonic reducers.
+
+Pilot deployments in the UK have moved faster than expected, though most remain below 34 units per site. Pilot deployments in Germany have moved faster than expected, though most remain below 12 units per site. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork. The regulatory picture in Germany continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork.

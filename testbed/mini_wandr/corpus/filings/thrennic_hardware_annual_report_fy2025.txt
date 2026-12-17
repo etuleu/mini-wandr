@@ -1,0 +1,61 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+THRENNIC HARDWARE
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Thrennic Hardware (the "Company") designs and sells robotics and hardware products to industrial customers. We also operate an engineering site in Raleigh.
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Several integrators noted that customers now ask for predictive maintenance as a baseline requirement rather than an optional add-on. Insurance underwriters have begun to request export-control evidence before quoting product-liability cover for autonomous equipment. Interest from South Korea logistics operators picked up after two large retailers published automation targets for 2027. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers.
+
+Products. Our portfolio includes the Dunlin-3 time-of-flight sensor (legacy) and related service contracts. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 6% and 50%. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2027. Order intake in the edge inference segment was uneven through the period, with 10% of bookings concentrated in the final six weeks.
+
+PART II - WORKFORCE
+
+Workforce figures are discussed in our quarterly investor materials. The regulatory picture in India continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork. Channel checks suggest inventory at distributors fell by roughly 11% quarter over quarter, which should support pricing into the next cycle.
+
+PART III - SELECTED FINANCIAL DATA
+
+Revenue for the fourth quarter of 2025 was $138.9 million, compared with $89.3 million in the fourth quarter of 2024 and $117.2 million in the third quarter of 2025. Full-year 2025 revenue was $464.2 million. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 75-day response times.
+
+PART IV - RISK FACTORS
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. Open-source tooling around predictive maintenance matured noticeably, lowering the integration burden for small manufacturers. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 16% of sales. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Pilot deployments in the EU have moved faster than expected, though most remain below 31 units per site. Pilot deployments in the UK have moved faster than expected, though most remain below 32 units per site.
+
+## Liquidity
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Standards bodies are expected to publish revised safety guidance for predictive maintenance before the end of 2027. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Pricing for bearings softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
+
+Pricing for harmonic reducers softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Management reiterated that component lead times for harmonic reducers have normalised, although spot pricing remained roughly 6% above pre-2022 levels. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in edge inference will struggle to fund the next generation of over-the-air updates. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in collaborative robotics will struggle to fund the next generation of over-the-air updates. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 8% and 54%. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+## Liquidity
+
+Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 26% above pre-2022 levels. Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 21% and 53%. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 14% and 49%. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving rare-earth magnets. Order intake in the intralogistics segment was uneven through the period, with 19% of bookings concentrated in the final six weeks.
+
+Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 28% and 56%. The regulatory picture in India continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+## Legal proceedings
+
+The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Energy costs in North America remained a drag on fabrication-heavy suppliers, adding an estimated 29% to unit cost. Channel checks suggest inventory at distributors fell by roughly 16% quarter over quarter, which should support pricing into the next cycle. Pricing for FPGAs softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Insurance underwriters have begun to request export-control evidence before quoting product-liability cover for autonomous equipment.
+
+Energy costs in Southeast Asia remained a drag on fabrication-heavy suppliers, adding an estimated 27% to unit cost. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Channel checks suggest inventory at distributors fell by roughly 37% quarter over quarter, which should support pricing into the next cycle. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers.
+
+Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 16% above pre-2022 levels. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+## Legal proceedings
+
+Gross margin commentary was cautious: freight, power semiconductors costs and warranty reserves all moved against suppliers in the second half. Open-source tooling around fleet orchestration matured noticeably, lowering the integration burden for small manufacturers. Customer surveys continue to rank uptime, service coverage and over-the-air updates ahead of list price when shortlisting vendors. Channel checks suggest inventory at distributors fell by roughly 15% quarter over quarter, which should support pricing into the next cycle. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving power semiconductors. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+## Controls and procedures
+
+Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Energy costs in Japan remained a drag on fabrication-heavy suppliers, adding an estimated 27% to unit cost.
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for over-the-air updates. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. The regulatory picture in Germany continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. Interest from India logistics operators picked up after two large retailers published automation targets for 2027. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for on-device inference. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times.
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of on-device inference. The regulatory picture in India continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. Several integrators noted that customers now ask for on-device inference as a baseline requirement rather than an optional add-on. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Energy costs in Taiwan remained a drag on fabrication-heavy suppliers, adding an estimated 38% to unit cost.

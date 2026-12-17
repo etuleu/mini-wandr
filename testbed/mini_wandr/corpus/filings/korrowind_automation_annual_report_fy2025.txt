@@ -1,0 +1,53 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+KORROWIND AUTOMATION
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Korrowind Automation (the "Company") designs and sells robotics and hardware products to industrial customers. Our principal executive offices are located in Haifa. The Company was incorporated in 2011. We also operate an engineering site in Raleigh.
+
+A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 29% of sales. Interest from Southeast Asia logistics operators picked up after two large retailers published automation targets for 2027. Interest from India logistics operators picked up after two large retailers published automation targets for 2027.
+
+Products. Our portfolio includes the Osprey-2 wafer-handling robot (legacy) and related service contracts. Several integrators noted that customers now ask for over-the-air updates as a baseline requirement rather than an optional add-on. Gross margin commentary was cautious: freight, harmonic reducers costs and warranty reserves all moved against suppliers in the second half. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2026.
+
+PART II - WORKFORCE
+
+Workforce figures are discussed in our quarterly investor materials. Order intake in the intralogistics segment was uneven through the period, with 13% of bookings concentrated in the final six weeks. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2026.
+
+PART III - SELECTED FINANCIAL DATA
+
+Revenue for the fourth quarter of 2025 was $100,300 thousand, compared with $78,500 thousand in the fourth quarter of 2024 and $80,800 thousand in the third quarter of 2025. Full-year 2025 revenue was $320,900 thousand. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 32% and 49%. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for digital-twin simulation.
+
+PART IV - RISK FACTORS
+
+## Customers
+
+Energy costs in the UK remained a drag on fabrication-heavy suppliers, adding an estimated 19% to unit cost. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 19% of sales. Several integrators noted that customers now ask for functional-safety certification as a baseline requirement rather than an optional add-on. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Energy costs in Southeast Asia remained a drag on fabrication-heavy suppliers, adding an estimated 29% to unit cost. Gross margin commentary was cautious: freight, DRAM costs and warranty reserves all moved against suppliers in the second half. The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork.
+
+## Risk factors
+
+Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Several integrators noted that customers now ask for vision-guided picking as a baseline requirement rather than an optional add-on. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for safety-rated speed monitoring. Energy costs in the Nordics remained a drag on fabrication-heavy suppliers, adding an estimated 32% to unit cost.
+
+Management reiterated that component lead times for image sensors have normalised, although spot pricing remained roughly 36% above pre-2022 levels. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 21% and 45%. Open-source tooling around digital-twin simulation matured noticeably, lowering the integration burden for small manufacturers. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of functional-safety certification. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2027. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving lidar emitters. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times. Standards bodies are expected to publish revised safety guidance for fleet orchestration before the end of 2026. Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 8% above pre-2022 levels.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 38% of sales. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers. Management reiterated that component lead times for bearings have normalised, although spot pricing remained roughly 8% above pre-2022 levels. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Open-source tooling around vision-guided picking matured noticeably, lowering the integration burden for small manufacturers. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Order intake in the intralogistics segment was uneven through the period, with 19% of bookings concentrated in the final six weeks. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Order intake in the collaborative robotics segment was uneven through the period, with 34% of bookings concentrated in the final six weeks. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Pilot deployments in South Korea have moved faster than expected, though most remain below 6 units per site.
+
+## Customers
+
+Several integrators noted that customers now ask for fleet orchestration as a baseline requirement rather than an optional add-on. Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 26% above pre-2022 levels. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Channel checks suggest inventory at distributors fell by roughly 29% quarter over quarter, which should support pricing into the next cycle. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving bearings. Channel checks suggest inventory at distributors fell by roughly 4% quarter over quarter, which should support pricing into the next cycle.
+
+## Liquidity
+
+The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Open-source tooling around digital-twin simulation matured noticeably, lowering the integration burden for small manufacturers.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 19% of sales. Customer surveys continue to rank uptime, service coverage and digital-twin simulation ahead of list price when shortlisting vendors. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2027.

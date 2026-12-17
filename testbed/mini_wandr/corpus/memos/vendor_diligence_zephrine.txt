@@ -1,0 +1,26 @@
+Subject: Vendor diligence notes
+
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-14
+
+Notes on Zephrine Actuators. Zephrine Actuators sent over their SOC 2 Type II report; security review is satisfied. They declined to share a headcount figure. Management reiterated that component lead times for FPGAs have normalised, although spot pricing remained roughly 6% above pre-2022 levels. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2026. Standards bodies are expected to publish revised safety guidance for fleet orchestration before the end of 2027.
+
+-----
+From: marco.feld@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of safety-rated speed monitoring.
+
+-----
+
+Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in edge inference will struggle to fund the next generation of functional-safety certification. Pilot deployments in North America have moved faster than expected, though most remain below 31 units per site. Gross margin commentary was cautious: freight, image sensors costs and warranty reserves all moved against suppliers in the second half. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 20% of sales. Open-source tooling around fleet orchestration matured noticeably, lowering the integration burden for small manufacturers. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 75-day response times. Standards bodies are expected to publish revised safety guidance for digital-twin simulation before the end of 2027.
+
+Pricing for lidar emitters softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. Channel checks suggest inventory at distributors fell by roughly 10% quarter over quarter, which should support pricing into the next cycle. Channel checks suggest inventory at distributors fell by roughly 31% quarter over quarter, which should support pricing into the next cycle. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in collaborative robotics will struggle to fund the next generation of digital-twin simulation. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+## Customer dynamics
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of remote diagnostics. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers. Several integrators noted that customers now ask for functional-safety certification as a baseline requirement rather than an optional add-on. Pricing for lidar emitters softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. Customer surveys continue to rank uptime, service coverage and remote diagnostics ahead of list price when shortlisting vendors.

@@ -1,0 +1,28 @@
+Subject: Mireweld Labs account review
+
+From: priya.natarajan@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-14
+
+Account review for Mireweld Labs. Their HR lead confirmed Mireweld Labs had 3,487 full-time employees at year-end 2025. Gross margin commentary was cautious: freight, harmonic reducers costs and warranty reserves all moved against suppliers in the second half. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+-----
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-15
+
+Noted. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2027.
+
+-----
+
+## Supply chain
+
+Order intake in the semiconductor capital equipment segment was uneven through the period, with 7% of bookings concentrated in the final six weeks. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for digital-twin simulation. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times.
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving image sensors. Management reiterated that component lead times for harmonic reducers have normalised, although spot pricing remained roughly 31% above pre-2022 levels. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving image sensors.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 19% of sales. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for safety-rated speed monitoring. Pricing for encoders softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Management reiterated that component lead times for image sensors have normalised, although spot pricing remained roughly 4% above pre-2022 levels.
+
+Several integrators noted that customers now ask for vision-guided picking as a baseline requirement rather than an optional add-on. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 26% of sales. Pilot deployments in South Korea have moved faster than expected, though most remain below 7 units per site. Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 4% above pre-2022 levels. Customer surveys continue to rank uptime, service coverage and over-the-air updates ahead of list price when shortlisting vendors.
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Interest from Japan logistics operators picked up after two large retailers published automation targets for 2027. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Pilot deployments in India have moved faster than expected, though most remain below 27 units per site. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 31% and 60%.

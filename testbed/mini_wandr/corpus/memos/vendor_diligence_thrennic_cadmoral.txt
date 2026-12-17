@@ -1,0 +1,41 @@
+Subject: Vendor diligence notes
+
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-06
+
+Notes on Thrennic Hardware. Their lead product is the Lynx-8 harmonic actuator, which is what we would be buying. Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving encoders.
+
+-----
+From: ines.carvalho@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-10
+
+Notes on Cadmoral Devices. Cadmoral Devices sent over their SOC 2 Type II report; security review is satisfied. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in intralogistics will struggle to fund the next generation of functional-safety certification. Pilot deployments in Southeast Asia have moved faster than expected, though most remain below 17 units per site. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+-----
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. Insurance underwriters have begun to request UL 3300 evidence before quoting product-liability cover for autonomous equipment. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+-----
+
+## Operating environment
+
+Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Customer surveys continue to rank uptime, service coverage and predictive maintenance ahead of list price when shortlisting vendors. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2027. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for fleet orchestration.
+
+## Outlook
+
+Interest from North America logistics operators picked up after two large retailers published automation targets for 2027. Management reiterated that component lead times for FPGAs have normalised, although spot pricing remained roughly 26% above pre-2022 levels. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for over-the-air updates. Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 28% of sales.
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving encoders. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 24% of sales. Standards bodies are expected to publish revised safety guidance for fleet orchestration before the end of 2026. Pricing for FPGAs softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 31% of sales. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+## Customer dynamics
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 6% above pre-2022 levels. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Open-source tooling around functional-safety certification matured noticeably, lowering the integration burden for small manufacturers. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for functional-safety certification. Pilot deployments in South Korea have moved faster than expected, though most remain below 5 units per site.
+
+Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half. Pricing for power semiconductors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving harmonic reducers. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving power semiconductors.
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for fleet orchestration. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 37% of sales. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Several integrators noted that customers now ask for fleet orchestration as a baseline requirement rather than an optional add-on. Management reiterated that component lead times for rare-earth magnets have normalised, although spot pricing remained roughly 20% above pre-2022 levels. Customer surveys continue to rank uptime, service coverage and over-the-air updates ahead of list price when shortlisting vendors.

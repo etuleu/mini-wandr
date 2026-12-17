@@ -1,0 +1,13 @@
+# Arvenk Robotics announces expansion
+
+*Press release - 2025-02-10*
+
+Arvenk Robotics opened a new facility in Raleigh, adding 54 jobs. Its lead product, the Tahr-9 servo drive, completed SOC 2 Type II scoping. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 11% and 61%. Customer surveys continue to rank uptime, service coverage and remote diagnostics ahead of list price when shortlisting vendors. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics.
+
+Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. Pilot deployments in Japan have moved faster than expected, though most remain below 20 units per site. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times. Several integrators noted that customers now ask for predictive maintenance as a baseline requirement rather than an optional add-on. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days.
+
+Interest from the EU logistics operators picked up after two large retailers published automation targets for 2027. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Energy costs in the Nordics remained a drag on fabrication-heavy suppliers, adding an estimated 28% to unit cost. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Pilot deployments in India have moved faster than expected, though most remain below 22 units per site.
+
+## Market context
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2026. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 5% and 60%. Energy costs in the EU remained a drag on fabrication-heavy suppliers, adding an estimated 32% to unit cost. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days.

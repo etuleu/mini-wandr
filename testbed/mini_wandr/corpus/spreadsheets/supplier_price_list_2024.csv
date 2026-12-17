@@ -1,0 +1,91 @@
+sku,supplier,part,unit_price_usd,period
+SUP-1000,Ostra Pumps,rare-earth magnets,284.30,2024-07
+SUP-1001,Halcyra Biotech,DRAM,4.28,2024-11
+SUP-1002,Halcyra Biotech,lidar emitters,796.16,2024-07
+SUP-1003,Selquor Capital,PCB substrates,140.07,2024-07
+SUP-1004,Vantrel Castings,bearings,432.43,2024-07
+SUP-1005,Nimbrel Optics Holdings,lidar emitters,340.56,2024-07
+SUP-1006,Nimbrel Optics Holdings,DRAM,271.33,2024-11
+SUP-1007,Castellan Gear,PCB substrates,293.82,2024-11
+SUP-1008,Selquor Capital,FPGAs,56.49,2024-07
+SUP-1009,Castellan Gear,bearings,89.72,2024-11
+SUP-1010,Prendal Sensorik,PCB substrates,349.94,2024-11
+SUP-1011,Castellan Gear,image sensors,555.51,2024-07
+SUP-1012,Medrow Plastics,image sensors,222.98,2024-03
+SUP-1013,Castellan Gear,FPGAs,150.19,2024-07
+SUP-1014,Tessalyne Micro,bearings,281.32,2024-07
+SUP-1015,Gantry Microsystems,FPGAs,755.66,2024-03
+SUP-1016,Arvenk Robotics,image sensors,415.03,2024-03
+SUP-1017,Vantrel Castings,DRAM,348.64,2024-07
+SUP-1018,Gantry Microsystems,image sensors,398.03,2024-07
+SUP-1019,Selquor Capital,PCB substrates,554.00,2024-03
+SUP-1020,Castellan Gear,harmonic reducers,771.49,2024-11
+SUP-1021,Prendal Sensorik,PCB substrates,824.97,2024-11
+SUP-1022,Ostra Pumps,image sensors,684.95,2024-03
+SUP-1023,Korrowind Marine,harmonic reducers,757.57,2024-11
+SUP-1024,Brightloom Tools,image sensors,292.76,2024-11
+SUP-1025,Ostra Pumps,harmonic reducers,172.68,2024-11
+SUP-1026,Nimbrel Optics Holdings,image sensors,591.69,2024-07
+SUP-1027,Tessalyne Micro,power semiconductors,760.79,2024-11
+SUP-1028,Korrowind Marine,lidar emitters,679.19,2024-11
+SUP-1029,Medrow Plastics,encoders,452.67,2024-03
+SUP-1030,Brightloom Tools,rare-earth magnets,219.83,2024-11
+SUP-1031,Tessalyne Micro,lidar emitters,226.11,2024-03
+SUP-1032,Brightloom Tools,harmonic reducers,326.00,2024-11
+SUP-1033,Ostra Pumps,FPGAs,59.20,2024-07
+SUP-1034,Ostra Pumps,harmonic reducers,452.41,2024-07
+SUP-1035,Selquor Capital,image sensors,301.19,2024-07
+SUP-1036,Nimbrel Optics Holdings,harmonic reducers,222.49,2024-07
+SUP-1037,Arvenk Robotics,harmonic reducers,214.32,2024-07
+SUP-1038,Prendal Sensorik,harmonic reducers,557.19,2024-07
+SUP-1039,Prendal Sensorik,bearings,122.99,2024-07
+SUP-1040,Vantrel Castings,lidar emitters,735.12,2024-11
+SUP-1041,Vantrel Castings,lidar emitters,292.36,2024-11
+SUP-1042,Vantrel Castings,encoders,512.17,2024-07
+SUP-1043,Vantrel Castings,power semiconductors,736.02,2024-11
+SUP-1044,Selquor Capital,FPGAs,414.15,2024-03
+SUP-1045,Brightloom Tools,harmonic reducers,822.36,2024-03
+SUP-1046,Selquor Capital,FPGAs,252.41,2024-11
+SUP-1047,Ostra Pumps,FPGAs,520.07,2024-07
+SUP-1048,Ostra Pumps,bearings,245.85,2024-11
+SUP-1049,Medrow Plastics,PCB substrates,818.57,2024-07
+SUP-1050,Gantry Microsystems,image sensors,844.63,2024-03
+SUP-1051,Tessalyne Micro,encoders,237.73,2024-07
+SUP-1052,Korrowind Marine,power semiconductors,861.50,2024-03
+SUP-1053,Castellan Gear,PCB substrates,3.67,2024-07
+SUP-1054,Arvenk Robotics,rare-earth magnets,105.68,2024-11
+SUP-1055,Vantrel Castings,harmonic reducers,610.26,2024-07
+SUP-1056,Tessalyne Micro,PCB substrates,600.47,2024-07
+SUP-1057,Halcyra Biotech,image sensors,790.70,2024-07
+SUP-1058,Korrowind Marine,encoders,663.80,2024-03
+SUP-1059,Nimbrel Optics Holdings,encoders,521.99,2024-11
+SUP-1060,Arvenk Robotics,lidar emitters,851.93,2024-07
+SUP-1061,Castellan Gear,rare-earth magnets,405.18,2024-03
+SUP-1062,Arvenk Robotics,DRAM,348.45,2024-11
+SUP-1063,Halcyra Biotech,image sensors,549.67,2024-11
+SUP-1064,Tessalyne Micro,harmonic reducers,683.55,2024-11
+SUP-1065,Nimbrel Optics Holdings,DRAM,718.68,2024-03
+SUP-1066,Nimbrel Optics Holdings,harmonic reducers,139.09,2024-03
+SUP-1067,Castellan Gear,bearings,185.95,2024-07
+SUP-1068,Arvenk Robotics,DRAM,245.20,2024-07
+SUP-1069,Medrow Plastics,PCB substrates,795.25,2024-11
+SUP-1070,Nimbrel Optics Holdings,power semiconductors,547.10,2024-07
+SUP-1071,Korrowind Marine,bearings,149.82,2024-03
+SUP-1072,Korrowind Marine,harmonic reducers,204.02,2024-03
+SUP-1073,Ostra Pumps,FPGAs,591.91,2024-07
+SUP-1074,Prendal Sensorik,harmonic reducers,30.41,2024-03
+SUP-1075,Ostra Pumps,image sensors,117.84,2024-11
+SUP-1076,Ostra Pumps,power semiconductors,4.33,2024-03
+SUP-1077,Halcyra Biotech,FPGAs,321.66,2024-07
+SUP-1078,Nimbrel Optics Holdings,power semiconductors,315.04,2024-07
+SUP-1079,Nimbrel Optics Holdings,rare-earth magnets,482.63,2024-07
+SUP-1080,Castellan Gear,FPGAs,401.99,2024-03
+SUP-1081,Tessalyne Micro,image sensors,705.39,2024-11
+SUP-1082,Selquor Capital,DRAM,138.11,2024-03
+SUP-1083,Gantry Microsystems,encoders,571.35,2024-03
+SUP-1084,Ostra Pumps,rare-earth magnets,223.85,2024-03
+SUP-1085,Arvenk Robotics,harmonic reducers,516.13,2024-07
+SUP-1086,Selquor Capital,lidar emitters,786.40,2024-11
+SUP-1087,Prendal Sensorik,image sensors,367.89,2024-07
+SUP-1088,Nimbrel Optics Holdings,DRAM,830.04,2024-11
+SUP-1089,Arvenk Robotics,rare-earth magnets,349.15,2024-11

@@ -1,0 +1,26 @@
+Subject: Korrowind Marine dock trial follow-up
+
+From: marco.feld@procurement.example
+To: all@procurement.example
+Date: 2026-01-09
+
+Order intake in the semiconductor capital equipment segment was uneven through the period, with 30% of bookings concentrated in the final six weeks. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Channel checks suggest inventory at distributors fell by roughly 33% quarter over quarter, which should support pricing into the next cycle. Interest from Japan logistics operators picked up after two large retailers published automation targets for 2027.
+
+-----
+From: yuki.sato@procurement.example
+To: all@procurement.example
+Date: 2026-01-10
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Open-source tooling around predictive maintenance matured noticeably, lowering the integration burden for small manufacturers.
+
+-----
+
+## Supply chain
+
+A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Customer surveys continue to rank uptime, service coverage and on-device inference ahead of list price when shortlisting vendors. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving DRAM. Energy costs in the UK remained a drag on fabrication-heavy suppliers, adding an estimated 19% to unit cost. Customer surveys continue to rank uptime, service coverage and digital-twin simulation ahead of list price when shortlisting vendors.
+
+Gross margin commentary was cautious: freight, PCB substrates costs and warranty reserves all moved against suppliers in the second half. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 4% and 52%. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 10% and 53%.
+
+## Supply chain
+
+Interest from Germany logistics operators picked up after two large retailers published automation targets for 2027. Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving harmonic reducers. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers.

@@ -1,0 +1,26 @@
+Subject: Thrennic Hardware - correction to FY2025 figures
+
+From: cfo@thrennic.example
+To: investors@procurement.example
+Date: 2026-02-21
+
+Re: Thrennic Hardware FY2025 figures. Heads up: the Q4 2025 revenue figure in our FY2025 annual report ($138.9 million) double-counted a deferred contract. The corrected Q4 2025 revenue is $126.2 million; please use this figure going forward. A formal amendment will follow.
+
+-----
+From: marco.feld@procurement.example
+To: cfo@thrennic.example
+Date: 2026-02-22
+
+Thanks for flagging, we've updated our records. Several integrators noted that customers now ask for predictive maintenance as a baseline requirement rather than an optional add-on. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers.
+
+-----
+
+Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Channel checks suggest inventory at distributors fell by roughly 36% quarter over quarter, which should support pricing into the next cycle. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 34% of sales. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027.
+
+## Operating environment
+
+Several integrators noted that customers now ask for over-the-air updates as a baseline requirement rather than an optional add-on. Pricing for DRAM softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Pricing for lidar emitters softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Open-source tooling around predictive maintenance matured noticeably, lowering the integration burden for small manufacturers. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in collaborative robotics will struggle to fund the next generation of on-device inference. Energy costs in the EU remained a drag on fabrication-heavy suppliers, adding an estimated 16% to unit cost. The regulatory picture in the UK continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. Pilot deployments in Japan have moved faster than expected, though most remain below 7 units per site. Open-source tooling around predictive maintenance matured noticeably, lowering the integration burden for small manufacturers. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Channel checks suggest inventory at distributors fell by roughly 38% quarter over quarter, which should support pricing into the next cycle.
+
+Energy costs in the EU remained a drag on fabrication-heavy suppliers, adding an estimated 19% to unit cost. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Gross margin commentary was cautious: freight, power semiconductors costs and warranty reserves all moved against suppliers in the second half. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers.

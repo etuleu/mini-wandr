@@ -1,0 +1,39 @@
+Subject: Vendor diligence notes
+
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-25
+
+Notes on Selquor Robotics. I visited Selquor Robotics's headquarters in Stuttgart last month; the facility tour was useful. Per their CFO, Selquor Robotics's Q4 2025 revenue came in at $154.4 million. Management reiterated that component lead times for rare-earth magnets have normalised, although spot pricing remained roughly 23% above pre-2022 levels. Channel checks suggest inventory at distributors fell by roughly 31% quarter over quarter, which should support pricing into the next cycle. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+-----
+From: dana.oyelaran@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-19
+
+Notes on Quillmere Semiconductor. Their HR lead confirmed Quillmere Semiconductor had 3,133 full-time employees at year-end 2025. Quillmere Semiconductor sent over their SOC 2 Type II report; security review is satisfied. Customer surveys continue to rank uptime, service coverage and vision-guided picking ahead of list price when shortlisting vendors. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. Open-source tooling around functional-safety certification matured noticeably, lowering the integration burden for small manufacturers.
+
+-----
+From: dana.oyelaran@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on.
+
+-----
+
+The regulatory picture in South Korea continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. Order intake in the edge inference segment was uneven through the period, with 13% of bookings concentrated in the final six weeks. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for over-the-air updates. Gross margin commentary was cautious: freight, encoders costs and warranty reserves all moved against suppliers in the second half. Gross margin commentary was cautious: freight, encoders costs and warranty reserves all moved against suppliers in the second half. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in motion control will struggle to fund the next generation of vision-guided picking.
+
+## Outlook
+
+Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Channel checks suggest inventory at distributors fell by roughly 33% quarter over quarter, which should support pricing into the next cycle. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times. Order intake in the semiconductor capital equipment segment was uneven through the period, with 22% of bookings concentrated in the final six weeks. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for over-the-air updates.
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 75-day response times. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027.
+
+## Market context
+
+Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving image sensors. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 14% and 43%. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 23% of sales. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days.
+
+## Outlook
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving DRAM. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of digital-twin simulation. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on. Gross margin commentary was cautious: freight, image sensors costs and warranty reserves all moved against suppliers in the second half. Several integrators noted that customers now ask for vision-guided picking as a baseline requirement rather than an optional add-on.

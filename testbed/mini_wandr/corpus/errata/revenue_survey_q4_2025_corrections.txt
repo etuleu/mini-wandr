@@ -1,0 +1,8 @@
+ERRATUM / CORRECTION NOTICE
+Issued: 2026-02-22
+
+Nimbrel Photonics: Q4 2025 revenue was misstated in the Q4 2025 revenue survey (spreadsheets/q4_2025_revenue_survey.csv) as $42.6 million. The corrected Q4 2025 revenue is $52.5 million. This notice supersedes the earlier figure.
+
+Delvantis Fabrication: Q4 2025 revenue was misstated in the Q4 2025 revenue survey (spreadsheets/q4_2025_revenue_survey.csv) as $207.4 million. The corrected Q4 2025 revenue is $260.5 million. This notice supersedes the earlier figure.
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 16% and 62%. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for vision-guided picking. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs.

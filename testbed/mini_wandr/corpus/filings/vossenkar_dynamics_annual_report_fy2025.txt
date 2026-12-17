@@ -1,0 +1,51 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+VOSSENKAR DYNAMICS
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Vossenkar Dynamics (the "Company") designs and sells robotics and hardware products to industrial customers. Our principal executive offices are located in San Jose. The Company was incorporated in 2001. We also operate an engineering site in Leuven.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 33% of sales. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 30% and 46%. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in precision optics will struggle to fund the next generation of functional-safety certification. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+Products. Our portfolio includes the Ibis-3 servo drive (legacy) and related service contracts. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 11% and 49%. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 19% of sales.
+
+PART II - WORKFORCE
+
+Workforce figures are discussed in our quarterly investor materials. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving rare-earth magnets.
+
+PART III - SELECTED FINANCIAL DATA
+
+Full-year 2025 revenue was $57,500 thousand; quarterly detail is provided in our supplemental investor materials. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Open-source tooling around over-the-air updates matured noticeably, lowering the integration burden for small manufacturers.
+
+PART IV - RISK FACTORS
+
+## Competition
+
+Pilot deployments in the UK have moved faster than expected, though most remain below 29 units per site. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Management reiterated that component lead times for bearings have normalised, although spot pricing remained roughly 28% above pre-2022 levels. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Standards bodies are expected to publish revised safety guidance for fleet orchestration before the end of 2026. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. The regulatory picture in Germany continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment.
+
+A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days.
+
+## Risk factors
+
+Gross margin commentary was cautious: freight, harmonic reducers costs and warranty reserves all moved against suppliers in the second half. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving PCB substrates. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving encoders. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving bearings. Several integrators noted that customers now ask for predictive maintenance as a baseline requirement rather than an optional add-on. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving PCB substrates. Order intake in the intralogistics segment was uneven through the period, with 5% of bookings concentrated in the final six weeks.
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 31% and 50%. Pilot deployments in South Korea have moved faster than expected, though most remain below 38 units per site. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 5% and 58%. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 23% and 65%. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+Order intake in the contract fabrication segment was uneven through the period, with 28% of bookings concentrated in the final six weeks. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2027. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 29% and 41%. Interest from North America logistics operators picked up after two large retailers published automation targets for 2027.
+
+The regulatory picture in the UK continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. The regulatory picture in the UK continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. The regulatory picture in North America continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2026.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in motion control will struggle to fund the next generation of digital-twin simulation. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times. Channel checks suggest inventory at distributors fell by roughly 4% quarter over quarter, which should support pricing into the next cycle.
+
+Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 28% above pre-2022 levels. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for predictive maintenance. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 29% and 44%. Pilot deployments in the UK have moved faster than expected, though most remain below 33 units per site. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 18% and 59%.

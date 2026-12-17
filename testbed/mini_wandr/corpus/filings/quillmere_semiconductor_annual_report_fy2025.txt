@@ -1,0 +1,61 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+QUILLMERE SEMICONDUCTOR
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Quillmere Semiconductor (the "Company") designs and sells robotics and hardware products to industrial customers. We also operate an engineering site in Pittsburgh.
+
+The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork. Energy costs in South Korea remained a drag on fabrication-heavy suppliers, adding an estimated 22% to unit cost. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 9% of sales.
+
+Products. Our portfolio includes the Saker-1 MEMS IMU (legacy) and related service contracts. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for fleet orchestration. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for functional-safety certification.
+
+PART II - WORKFORCE
+
+Workforce figures are discussed in our quarterly investor materials. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics.
+
+PART III - SELECTED FINANCIAL DATA
+
+Revenue for the fourth quarter of 2025 was $325.1 million, compared with $244.5 million in the fourth quarter of 2024 and $278.4 million in the third quarter of 2025. Full-year 2025 revenue was $1172.4 million. Several integrators noted that customers now ask for digital-twin simulation as a baseline requirement rather than an optional add-on. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 11% and 40%.
+
+PART IV - RISK FACTORS
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Pricing for lidar emitters softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 9% above pre-2022 levels. The regulatory picture in North America continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times. Pricing for PCB substrates softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
+
+Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. Several integrators noted that customers now ask for on-device inference as a baseline requirement rather than an optional add-on. Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Standards bodies are expected to publish revised safety guidance for predictive maintenance before the end of 2027. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in edge inference will struggle to fund the next generation of digital-twin simulation. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for predictive maintenance. Order intake in the intralogistics segment was uneven through the period, with 34% of bookings concentrated in the final six weeks. Channel checks suggest inventory at distributors fell by roughly 28% quarter over quarter, which should support pricing into the next cycle. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in edge inference will struggle to fund the next generation of functional-safety certification. Pilot deployments in Japan have moved faster than expected, though most remain below 19 units per site. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 11% of sales. The regulatory picture in India continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving rare-earth magnets.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 13% of sales. Energy costs in Germany remained a drag on fabrication-heavy suppliers, adding an estimated 38% to unit cost. Insurance underwriters have begun to request export-control evidence before quoting product-liability cover for autonomous equipment. Order intake in the machine vision segment was uneven through the period, with 34% of bookings concentrated in the final six weeks. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. Customer surveys continue to rank uptime, service coverage and remote diagnostics ahead of list price when shortlisting vendors.
+
+## Customers
+
+The regulatory picture in the Nordics continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 10% and 62%. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 21% of sales. Pricing for power semiconductors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Open-source tooling around functional-safety certification matured noticeably, lowering the integration burden for small manufacturers. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for vision-guided picking. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in motion control will struggle to fund the next generation of fleet orchestration.
+
+## Risk factors
+
+Pricing for harmonic reducers softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. The regulatory picture in South Korea continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork. The regulatory picture in Taiwan continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+## Competition
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of over-the-air updates. Channel checks suggest inventory at distributors fell by roughly 33% quarter over quarter, which should support pricing into the next cycle. Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 9% above pre-2022 levels. Pricing for rare-earth magnets softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Interest from India logistics operators picked up after two large retailers published automation targets for 2027. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+## Legal proceedings
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 7% and 47%. Management reiterated that component lead times for bearings have normalised, although spot pricing remained roughly 31% above pre-2022 levels. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs.
+
+## Legal proceedings
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 27% and 57%. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 9% and 63%. Order intake in the edge inference segment was uneven through the period, with 9% of bookings concentrated in the final six weeks. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Pricing for DRAM softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
+
+The regulatory picture in South Korea continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in edge inference will struggle to fund the next generation of vision-guided picking. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2026. Customer surveys continue to rank uptime, service coverage and digital-twin simulation ahead of list price when shortlisting vendors. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs.
+
+Gross margin commentary was cautious: freight, encoders costs and warranty reserves all moved against suppliers in the second half. Energy costs in the Nordics remained a drag on fabrication-heavy suppliers, adding an estimated 18% to unit cost. Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 36% and 57%. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2026.

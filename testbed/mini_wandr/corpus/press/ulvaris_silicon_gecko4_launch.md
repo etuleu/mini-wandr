@@ -1,0 +1,23 @@
+# Ulvaris Silicon makes the Gecko-4 edge AI SoC its lead product
+
+*Press release - 2025-10-12*
+
+Ulvaris Silicon today announced general availability of the Gecko-4 edge AI SoC, which becomes the company's lead product, succeeding the Kinkajou-2 edge AI SoC. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving harmonic reducers. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Management reiterated that component lead times for DRAM have normalised, although spot pricing remained roughly 22% above pre-2022 levels. Order intake in the edge inference segment was uneven through the period, with 35% of bookings concentrated in the final six weeks. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 29% above pre-2022 levels. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+## About Ulvaris Silicon
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 37% and 44%. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 12% of sales. Interest from Southeast Asia logistics operators picked up after two large retailers published automation targets for 2027. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving FPGAs.
+
+## About Ulvaris Silicon
+
+The regulatory picture in North America continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. Open-source tooling around fleet orchestration matured noticeably, lowering the integration burden for small manufacturers. Management reiterated that component lead times for DRAM have normalised, although spot pricing remained roughly 25% above pre-2022 levels. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving PCB substrates. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of digital-twin simulation.
+
+Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2027. Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Gross margin commentary was cautious: freight, encoders costs and warranty reserves all moved against suppliers in the second half. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment.
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for over-the-air updates. Standards bodies are expected to publish revised safety guidance for predictive maintenance before the end of 2026. Pilot deployments in India have moved faster than expected, though most remain below 5 units per site. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving FPGAs. Channel checks suggest inventory at distributors fell by roughly 22% quarter over quarter, which should support pricing into the next cycle. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times.
+
+## About Ulvaris Silicon
+
+Channel checks suggest inventory at distributors fell by roughly 14% quarter over quarter, which should support pricing into the next cycle. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for digital-twin simulation. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in intralogistics will struggle to fund the next generation of on-device inference. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers. Pilot deployments in the EU have moved faster than expected, though most remain below 36 units per site.

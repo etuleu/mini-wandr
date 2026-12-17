@@ -1,0 +1,6 @@
+ERRATUM / CORRECTION NOTICE
+Issued: 2026-02-19
+
+Prendalix Sensors: the year-end 2025 full-time headcount in the headcount tracker was entered as 2,009. The correct figure is 2,648. This notice supersedes the earlier figure.
+
+Pricing for power semiconductors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Management reiterated that component lead times for rare-earth magnets have normalised, although spot pricing remained roughly 20% above pre-2022 levels. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in precision optics will struggle to fund the next generation of over-the-air updates.

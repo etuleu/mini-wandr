@@ -1,0 +1,59 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+FERROWISP ROBOTICS
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Ferrowisp Robotics (the "Company") designs and sells robotics and hardware products to industrial customers. Our principal executive offices are located in Gothenburg. The Company was incorporated in 2007. We also operate an engineering site in Krakow.
+
+Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of safety-rated speed monitoring. Customer surveys continue to rank uptime, service coverage and digital-twin simulation ahead of list price when shortlisting vendors. Channel checks suggest inventory at distributors fell by roughly 14% quarter over quarter, which should support pricing into the next cycle. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 35% of sales.
+
+Products. Our portfolio includes the Petrel-3 autonomous mobile robot (legacy) and related service contracts. Customer surveys continue to rank uptime, service coverage and predictive maintenance ahead of list price when shortlisting vendors. Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 20% above pre-2022 levels. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times.
+
+PART II - WORKFORCE
+
+The Company does not publicly disclose its employee headcount. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for predictive maintenance. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for on-device inference.
+
+PART III - SELECTED FINANCIAL DATA
+
+Full-year 2025 revenue was $456.4 million; quarterly detail is provided in our supplemental investor materials. Pilot deployments in the EU have moved faster than expected, though most remain below 17 units per site. Gross margin commentary was cautious: freight, power semiconductors costs and warranty reserves all moved against suppliers in the second half.
+
+PART IV - RISK FACTORS
+
+Several integrators noted that customers now ask for functional-safety certification as a baseline requirement rather than an optional add-on. Gross margin commentary was cautious: freight, bearings costs and warranty reserves all moved against suppliers in the second half. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half.
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2027. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving PCB substrates. Interest from the UK logistics operators picked up after two large retailers published automation targets for 2027. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 34% and 62%. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified.
+
+Interest from the UK logistics operators picked up after two large retailers published automation targets for 2027. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. Channel checks suggest inventory at distributors fell by roughly 19% quarter over quarter, which should support pricing into the next cycle. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 29% of sales. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in collaborative robotics will struggle to fund the next generation of remote diagnostics. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Open-source tooling around predictive maintenance matured noticeably, lowering the integration burden for small manufacturers.
+
+## Risk factors
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 21% of sales. Channel checks suggest inventory at distributors fell by roughly 37% quarter over quarter, which should support pricing into the next cycle. Customer surveys continue to rank uptime, service coverage and vision-guided picking ahead of list price when shortlisting vendors. Several integrators noted that customers now ask for functional-safety certification as a baseline requirement rather than an optional add-on. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Energy costs in North America remained a drag on fabrication-heavy suppliers, adding an estimated 26% to unit cost. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times.
+
+## Customers
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for fleet orchestration. Insurance underwriters have begun to request export-control evidence before quoting product-liability cover for autonomous equipment. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork.
+
+Several integrators noted that customers now ask for digital-twin simulation as a baseline requirement rather than an optional add-on. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2027. Open-source tooling around predictive maintenance matured noticeably, lowering the integration burden for small manufacturers. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Standards bodies are expected to publish revised safety guidance for digital-twin simulation before the end of 2026. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 10% and 43%. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2027. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of vision-guided picking.
+
+## Customers
+
+Management reiterated that component lead times for lidar emitters have normalised, although spot pricing remained roughly 5% above pre-2022 levels. Management reiterated that component lead times for image sensors have normalised, although spot pricing remained roughly 10% above pre-2022 levels. Order intake in the contract fabrication segment was uneven through the period, with 9% of bookings concentrated in the final six weeks. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 15% and 60%. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of fleet orchestration.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in motion control will struggle to fund the next generation of on-device inference. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 19% of sales.
+
+## Controls and procedures
+
+Channel checks suggest inventory at distributors fell by roughly 25% quarter over quarter, which should support pricing into the next cycle. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2026. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Management reiterated that component lead times for rare-earth magnets have normalised, although spot pricing remained roughly 37% above pre-2022 levels. Several integrators noted that customers now ask for over-the-air updates as a baseline requirement rather than an optional add-on. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. Channel checks suggest inventory at distributors fell by roughly 37% quarter over quarter, which should support pricing into the next cycle. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of over-the-air updates. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 32% of sales. Pilot deployments in Southeast Asia have moved faster than expected, though most remain below 29 units per site. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Open-source tooling around vision-guided picking matured noticeably, lowering the integration burden for small manufacturers.

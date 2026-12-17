@@ -1,0 +1,27 @@
+THRENNIC HARDWARE - ANNUAL REVIEW 2024 (ARCHIVED)
+
+Dated: 2025-02-11
+
+
+
+At December 31, 2024 the company employed 1,469 people. Revenue in the fourth quarter of 2024 was $103.4 million.
+
+Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of on-device inference. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in precision optics will struggle to fund the next generation of safety-rated speed monitoring.
+
+Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Pilot deployments in Germany have moved faster than expected, though most remain below 13 units per site. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork.
+
+Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. Channel checks suggest inventory at distributors fell by roughly 22% quarter over quarter, which should support pricing into the next cycle. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 16% and 61%. Channel checks suggest inventory at distributors fell by roughly 33% quarter over quarter, which should support pricing into the next cycle. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 8% and 57%.
+
+## Operating environment
+
+The regulatory picture in North America continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 14% and 52%. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 32% of sales. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2027. Order intake in the collaborative robotics segment was uneven through the period, with 28% of bookings concentrated in the final six weeks. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving DRAM. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 33% and 42%.
+
+Order intake in the semiconductor capital equipment segment was uneven through the period, with 37% of bookings concentrated in the final six weeks. Pricing for rare-earth magnets softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times. Customer surveys continue to rank uptime, service coverage and digital-twin simulation ahead of list price when shortlisting vendors.
+
+## Supply chain
+
+Management reiterated that component lead times for PCB substrates have normalised, although spot pricing remained roughly 24% above pre-2022 levels. Management reiterated that component lead times for rare-earth magnets have normalised, although spot pricing remained roughly 25% above pre-2022 levels. Pricing for rare-earth magnets softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Standards bodies are expected to publish revised safety guidance for predictive maintenance before the end of 2026. The regulatory picture in India continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork.
+
+Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Customer surveys continue to rank uptime, service coverage and digital-twin simulation ahead of list price when shortlisting vendors. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2026. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 17% of sales.
+
+Energy costs in Southeast Asia remained a drag on fabrication-heavy suppliers, adding an estimated 29% to unit cost. Gross margin commentary was cautious: freight, lidar emitters costs and warranty reserves all moved against suppliers in the second half. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Customer surveys continue to rank uptime, service coverage and predictive maintenance ahead of list price when shortlisting vendors. Channel checks suggest inventory at distributors fell by roughly 18% quarter over quarter, which should support pricing into the next cycle. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Open-source tooling around fleet orchestration matured noticeably, lowering the integration burden for small manufacturers.

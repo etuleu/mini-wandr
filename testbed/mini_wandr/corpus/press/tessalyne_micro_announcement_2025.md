@@ -1,0 +1,13 @@
+# Tessalyne Micro announces expansion
+
+*Press release - 2025-06-24*
+
+Tessalyne Micro opened a new facility in Vancouver, adding 67 jobs. Its lead product, the Ibis-7 machine-vision module, completed SOC 2 Type II scoping. Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Energy costs in South Korea remained a drag on fabrication-heavy suppliers, adding an estimated 16% to unit cost. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving rare-earth magnets. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 4% of sales. Several integrators noted that customers now ask for remote diagnostics as a baseline requirement rather than an optional add-on.
+
+Customer surveys continue to rank uptime, service coverage and over-the-air updates ahead of list price when shortlisting vendors. Open-source tooling around safety-rated speed monitoring matured noticeably, lowering the integration burden for small manufacturers. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving bearings. Several integrators noted that customers now ask for remote diagnostics as a baseline requirement rather than an optional add-on. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times. Management reiterated that component lead times for lidar emitters have normalised, although spot pricing remained roughly 19% above pre-2022 levels.
+
+## Outlook
+
+Gross margin commentary was cautious: freight, PCB substrates costs and warranty reserves all moved against suppliers in the second half. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in semiconductor capital equipment will struggle to fund the next generation of fleet orchestration. Order intake in the precision optics segment was uneven through the period, with 4% of bookings concentrated in the final six weeks. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 30% and 51%. The regulatory picture in Germany continues to evolve, and procurement teams are budgeting extra time for export-control paperwork.

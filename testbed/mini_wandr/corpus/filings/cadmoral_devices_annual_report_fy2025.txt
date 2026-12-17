@@ -1,0 +1,55 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+CADMORAL DEVICES
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Cadmoral Devices (the "Company") designs and sells robotics and hardware products to industrial customers. Our principal executive offices are located in Turin. The Company was incorporated in 2009. We also operate an engineering site in Nagoya.
+
+Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 27% above pre-2022 levels. Insurance underwriters have begun to request UL 3300 evidence before quoting product-liability cover for autonomous equipment. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 17% and 42%. Order intake in the machine vision segment was uneven through the period, with 37% of bookings concentrated in the final six weeks.
+
+Products. Our portfolio includes the Wren-2 harmonic actuator (legacy) and related service contracts. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving lidar emitters. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Channel checks suggest inventory at distributors fell by roughly 36% quarter over quarter, which should support pricing into the next cycle.
+
+PART II - WORKFORCE
+
+Workforce figures are discussed in our quarterly investor materials. Several integrators noted that customers now ask for vision-guided picking as a baseline requirement rather than an optional add-on. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2026.
+
+PART III - SELECTED FINANCIAL DATA
+
+As a privately held company, we do not report quarterly revenue publicly. Full-year results were in line with our internal plan. Standards bodies are expected to publish revised safety guidance for remote diagnostics before the end of 2027. Gross margin commentary was cautious: freight, DRAM costs and warranty reserves all moved against suppliers in the second half.
+
+PART IV - RISK FACTORS
+
+The regulatory picture in the Nordics continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork. Gross margin commentary was cautious: freight, rare-earth magnets costs and warranty reserves all moved against suppliers in the second half. The regulatory picture in North America continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork. Customer surveys continue to rank uptime, service coverage and predictive maintenance ahead of list price when shortlisting vendors. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Order intake in the contract fabrication segment was uneven through the period, with 9% of bookings concentrated in the final six weeks. Several integrators noted that customers now ask for remote diagnostics as a baseline requirement rather than an optional add-on.
+
+## Competition
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of vision-guided picking. Pricing for FPGAs softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Pilot deployments in Southeast Asia have moved faster than expected, though most remain below 25 units per site. Customer surveys continue to rank uptime, service coverage and fleet orchestration ahead of list price when shortlisting vendors.
+
+Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Several integrators noted that customers now ask for over-the-air updates as a baseline requirement rather than an optional add-on. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in intralogistics will struggle to fund the next generation of predictive maintenance.
+
+The regulatory picture in the UK continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork. Order intake in the collaborative robotics segment was uneven through the period, with 27% of bookings concentrated in the final six weeks. Customer surveys continue to rank uptime, service coverage and safety-rated speed monitoring ahead of list price when shortlisting vendors. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Several integrators noted that customers now ask for predictive maintenance as a baseline requirement rather than an optional add-on. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for over-the-air updates. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 75-day response times.
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Interest from North America logistics operators picked up after two large retailers published automation targets for 2027. Open-source tooling around on-device inference matured noticeably, lowering the integration burden for small manufacturers. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Management reiterated that component lead times for rare-earth magnets have normalised, although spot pricing remained roughly 16% above pre-2022 levels. Energy costs in India remained a drag on fabrication-heavy suppliers, adding an estimated 9% to unit cost. Energy costs in Germany remained a drag on fabrication-heavy suppliers, adding an estimated 13% to unit cost.
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Open-source tooling around digital-twin simulation matured noticeably, lowering the integration burden for small manufacturers. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 5% of sales. Energy costs in India remained a drag on fabrication-heavy suppliers, adding an estimated 37% to unit cost.
+
+## Customers
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 36% and 58%. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Management reiterated that component lead times for bearings have normalised, although spot pricing remained roughly 34% above pre-2022 levels. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers. Open-source tooling around over-the-air updates matured noticeably, lowering the integration burden for small manufacturers.
+
+The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2026. Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 31% above pre-2022 levels. Pilot deployments in South Korea have moved faster than expected, though most remain below 14 units per site. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2026. Pricing for rare-earth magnets softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in intralogistics will struggle to fund the next generation of vision-guided picking. The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 16% and 51%. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Pricing for rare-earth magnets softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days.
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. Energy costs in the EU remained a drag on fabrication-heavy suppliers, adding an estimated 36% to unit cost. Interest from Southeast Asia logistics operators picked up after two large retailers published automation targets for 2027. Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2026. Energy costs in South Korea remained a drag on fabrication-heavy suppliers, adding an estimated 35% to unit cost.
+
+## Competition
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 38% of sales. Several integrators noted that customers now ask for over-the-air updates as a baseline requirement rather than an optional add-on. Management reiterated that component lead times for harmonic reducers have normalised, although spot pricing remained roughly 18% above pre-2022 levels. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in collaborative robotics will struggle to fund the next generation of vision-guided picking. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Gross margin commentary was cautious: freight, image sensors costs and warranty reserves all moved against suppliers in the second half. Energy costs in North America remained a drag on fabrication-heavy suppliers, adding an estimated 6% to unit cost.

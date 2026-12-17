@@ -1,0 +1,69 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+ARVENQUE ROBOTICS
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Arvenque Robotics (the "Company") designs and sells robotics and hardware products to industrial customers. The Company was incorporated in 2011. We also operate an engineering site in Boston.
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Standards bodies are expected to publish revised safety guidance for fleet orchestration before the end of 2026. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for on-device inference. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days.
+
+Products. Our portfolio includes the Petrel-3 MEMS IMU (legacy) and related service contracts. Pilot deployments in India have moved faster than expected, though most remain below 21 units per site. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving bearings. The regulatory picture in Japan continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork.
+
+PART II - WORKFORCE
+
+Workforce figures are discussed in our quarterly investor materials. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Customer surveys continue to rank uptime, service coverage and safety-rated speed monitoring ahead of list price when shortlisting vendors.
+
+PART III - SELECTED FINANCIAL DATA
+
+Full-year 2025 revenue was $601,700 thousand; quarterly detail is provided in our supplemental investor materials. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for UL 3300 paperwork. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+PART IV - RISK FACTORS
+
+## Competition
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for over-the-air updates. Customer surveys continue to rank uptime, service coverage and fleet orchestration ahead of list price when shortlisting vendors. Pilot deployments in Taiwan have moved faster than expected, though most remain below 24 units per site. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+Open-source tooling around vision-guided picking matured noticeably, lowering the integration burden for small manufacturers. Customer surveys continue to rank uptime, service coverage and on-device inference ahead of list price when shortlisting vendors. Pilot deployments in South Korea have moved faster than expected, though most remain below 32 units per site. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2027. Pilot deployments in India have moved faster than expected, though most remain below 38 units per site. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on.
+
+Interest from Southeast Asia logistics operators picked up after two large retailers published automation targets for 2027. Customer surveys continue to rank uptime, service coverage and on-device inference ahead of list price when shortlisting vendors. Order intake in the collaborative robotics segment was uneven through the period, with 37% of bookings concentrated in the final six weeks. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 20% of sales. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027.
+
+Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers. Order intake in the edge inference segment was uneven through the period, with 15% of bookings concentrated in the final six weeks. The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+## Legal proceedings
+
+We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Customer surveys continue to rank uptime, service coverage and safety-rated speed monitoring ahead of list price when shortlisting vendors. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 33% and 64%. Insurance underwriters have begun to request IEC 61508 evidence before quoting product-liability cover for autonomous equipment. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for fleet orchestration. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Interest from Japan logistics operators picked up after two large retailers published automation targets for 2027.
+
+## Liquidity
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving harmonic reducers. Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 15% above pre-2022 levels. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving FPGAs. Pilot deployments in Germany have moved faster than expected, though most remain below 30 units per site. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 5% and 47%.
+
+## Competition
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 14% and 57%. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 75-day response times. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving bearings. Channel checks suggest inventory at distributors fell by roughly 26% quarter over quarter, which should support pricing into the next cycle. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2027.
+
+## Risk factors
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 34% and 62%. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Channel checks suggest inventory at distributors fell by roughly 4% quarter over quarter, which should support pricing into the next cycle. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving PCB substrates.
+
+Interest from Germany logistics operators picked up after two large retailers published automation targets for 2027. Customer surveys continue to rank uptime, service coverage and remote diagnostics ahead of list price when shortlisting vendors. Pricing for FPGAs softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Order intake in the semiconductor capital equipment segment was uneven through the period, with 15% of bookings concentrated in the final six weeks. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for safety-rated speed monitoring. Energy costs in Taiwan remained a drag on fabrication-heavy suppliers, adding an estimated 38% to unit cost.
+
+Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 35% of sales. Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2026. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2026. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs.
+
+## Liquidity
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 12% and 43%. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving PCB substrates. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving power semiconductors. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 60-day response times.
+
+## Customers
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 35% and 61%. Order intake in the motion control segment was uneven through the period, with 27% of bookings concentrated in the final six weeks. Interest from Southeast Asia logistics operators picked up after two large retailers published automation targets for 2027. Energy costs in Southeast Asia remained a drag on fabrication-heavy suppliers, adding an estimated 37% to unit cost. Interest from the Nordics logistics operators picked up after two large retailers published automation targets for 2027. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Open-source tooling around digital-twin simulation matured noticeably, lowering the integration burden for small manufacturers.
+
+Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. The regulatory picture in Southeast Asia continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. Pilot deployments in the Nordics have moved faster than expected, though most remain below 37 units per site. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The regulatory picture in Taiwan continues to evolve, and procurement teams are budgeting extra time for export-control paperwork.
+
+The regulatory picture in the UK continues to evolve, and procurement teams are budgeting extra time for IEC 61508 paperwork. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for over-the-air updates. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 35% and 44%.

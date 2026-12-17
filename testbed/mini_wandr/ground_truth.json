@@ -1,0 +1,1349 @@
+{
+ "seed": 20261217,
+ "companies": [
+  "Arvenque Robotics",
+  "Tessaline Microdevices",
+  "Korrowind Automation",
+  "Quillmere Semiconductor",
+  "Vossenkar Dynamics",
+  "Halcyra Motion Systems",
+  "Nimbrel Photonics",
+  "Oskaveth Machines",
+  "Prendalix Sensors",
+  "Ruvenna Systems",
+  "Selquor Robotics",
+  "Thrennic Hardware",
+  "Ulvaris Silicon",
+  "Wendrake Industrial",
+  "Yorvessa Labs",
+  "Zephrine Actuators",
+  "Cadmoral Devices",
+  "Delvantis Fabrication",
+  "Ferrowisp Robotics",
+  "Gantrelle Microsystems"
+ ],
+ "attributes": [
+  "hq_city",
+  "founded_year",
+  "q4_2025_revenue_musd",
+  "headcount",
+  "soc2_certified",
+  "lead_product"
+ ],
+ "former_names": {
+  "Ruvenna Systems": "Ostrakon Motion",
+  "Selquor Robotics": "Bluefen Automata",
+  "Ulvaris Silicon": "Carnath Semiconductor",
+  "Yorvessa Labs": "Mireweld Labs",
+  "Gantrelle Microsystems": "Pellmont Devices"
+ },
+ "cells": {
+  "Arvenque Robotics": {
+   "hq_city": {
+    "value": "Denver",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/precision_hardware_and_advanced_fabrication_landscape_jan2026.md",
+     "corpus/memos/vendor_diligence_wendrake_arvenque.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2011,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/arvenque_robotics_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 165.8,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_wendrake_arvenque.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 3751,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/headcount_tracker_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": false,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_wendrake_arvenque.txt",
+     "corpus/spreadsheets/vendor_security_matrix_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Fennec-8 machine-vision module",
+    "variants": [
+     "fennec8"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/precision_hardware_and_advanced_fabrication_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Tessaline Microdevices": {
+   "hq_city": {
+    "value": "Leuven",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/tessaline_microdevices_annual_report_fy2025.txt",
+     "corpus/industry_notes/warehouse_and_logistics_robotics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2008,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/tessaline_microdevices_annual_report_fy2025.txt",
+     "corpus/industry_notes/warehouse_and_logistics_robotics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 274.3,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_tessaline_prendalix.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 2199,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/tessaline_microdevices_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": "unverified",
+    "variants": [],
+    "category": "unverified",
+    "valid_sources": [],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Dhole-9 edge AI SoC",
+    "variants": [
+     "dhole9"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_tessaline_prendalix.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Korrowind Automation": {
+   "hq_city": {
+    "value": "Haifa",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/korrowind_automation_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2011,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/korrowind_automation_annual_report_fy2025.txt",
+     "corpus/industry_notes/semiconductors_for_robotics_and_edge_ai_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 87.3,
+    "variants": [],
+    "category": "errata",
+    "valid_sources": [
+     "corpus/errata/korrowind_automation_q4_2025_restatement.txt"
+    ],
+    "superseded_sources": [
+     "corpus/filings/korrowind_automation_annual_report_fy2025.txt"
+    ],
+    "superseded_value": 100.3
+   },
+   "headcount": {
+    "value": 255,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_korrowind_ulvaris.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_korrowind_ulvaris.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Numbat-9 harmonic actuator",
+    "variants": [
+     "numbat9"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_korrowind_ulvaris.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Quillmere Semiconductor": {
+   "hq_city": {
+    "value": "Nagoya",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/industrial_automation_and_motion_control_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": "unverified",
+    "variants": [],
+    "category": "unverified",
+    "valid_sources": [],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 325.1,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/quillmere_semiconductor_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 3133,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_selquor_quillmere.txt",
+     "corpus/spreadsheets/headcount_tracker_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_selquor_quillmere.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Corvid-3 power-management IC",
+    "variants": [
+     "corvid3"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/industrial_automation_and_motion_control_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Vossenkar Dynamics": {
+   "hq_city": {
+    "value": "San Jose",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/vossenkar_dynamics_annual_report_fy2025.txt",
+     "corpus/industry_notes/sensing_perception_and_photonics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2001,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/vossenkar_dynamics_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 15.8,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 232,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_yorvessa_vossenkar.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": "unverified",
+    "variants": [],
+    "category": "unverified",
+    "valid_sources": [],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Avocet-2 MEMS IMU",
+    "variants": [
+     "avocet2"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_yorvessa_vossenkar.txt",
+     "corpus/press/vossenkar_dynamics_avocet2_launch.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Halcyra Motion Systems": {
+   "hq_city": {
+    "value": "Cambridge",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/halcyra_motion_systems_annual_report_fy2025.txt",
+     "corpus/industry_notes/precision_hardware_and_advanced_fabrication_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2008,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/halcyra_motion_systems_annual_report_fy2025.txt",
+     "corpus/industry_notes/precision_hardware_and_advanced_fabrication_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 110.5,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_halcyra_nimbrel.txt",
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": "unverified",
+    "variants": [],
+    "category": "unverified",
+    "valid_sources": [],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/press/halcyra_motion_systems_soc2_type_ii_attestation.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Godwit-8 power-management IC",
+    "variants": [
+     "godwit8"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/precision_hardware_and_advanced_fabrication_landscape_jan2026.md",
+     "corpus/memos/vendor_diligence_halcyra_nimbrel.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Nimbrel Photonics": {
+   "hq_city": {
+    "value": "Osaka",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_halcyra_nimbrel.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2005,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/industrial_automation_and_motion_control_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 52.5,
+    "variants": [],
+    "category": "errata",
+    "valid_sources": [
+     "corpus/errata/revenue_survey_q4_2025_corrections.txt"
+    ],
+    "superseded_sources": [
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_value": 42.6
+   },
+   "headcount": {
+    "value": 1811,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_halcyra_nimbrel.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/vendor_security_matrix_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Kestrel-6 servo drive",
+    "variants": [
+     "kestrel6"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/industrial_automation_and_motion_control_landscape_jan2026.md",
+     "corpus/press/nimbrel_photonics_kestrel6_launch.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Oskaveth Machines": {
+   "hq_city": {
+    "value": "Eindhoven",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/warehouse_and_logistics_robotics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2018,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/oskaveth_machines_annual_report_fy2025.txt",
+     "corpus/industry_notes/warehouse_and_logistics_robotics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": "unverified",
+    "variants": [],
+    "category": "unverified",
+    "valid_sources": [],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 1925,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_oskaveth_delvantis.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/vendor_security_matrix_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Pika-6 wafer-handling robot",
+    "variants": [
+     "pika6"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_oskaveth_delvantis.txt",
+     "corpus/press/oskaveth_machines_pika6_launch.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Prendalix Sensors": {
+   "hq_city": {
+    "value": "Boston",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_tessaline_prendalix.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2005,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/warehouse_and_logistics_robotics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 76.1,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 2648,
+    "variants": [],
+    "category": "errata",
+    "valid_sources": [
+     "corpus/errata/headcount_tracker_2025_erratum.txt"
+    ],
+    "superseded_sources": [
+     "corpus/spreadsheets/headcount_tracker_2025.csv"
+    ],
+    "superseded_value": 2009
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_tessaline_prendalix.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Sika-3 radiation-hardened FPGA",
+    "variants": [
+     "sika3"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/warehouse_and_logistics_robotics_landscape_jan2026.md",
+     "corpus/memos/vendor_diligence_tessaline_prendalix.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Ruvenna Systems": {
+   "hq_city": {
+    "value": "Bangalore",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/ruvenna_systems_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2004,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/sensing_perception_and_photonics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 211.2,
+    "variants": [],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 2723,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/headcount_tracker_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/spreadsheets/vendor_security_matrix_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Oncilla-3 machine-vision module",
+    "variants": [
+     "oncilla3"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/press/ruvenna_systems_oncilla3_launch.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Selquor Robotics": {
+   "hq_city": {
+    "value": "Stuttgart",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/precision_hardware_and_advanced_fabrication_landscape_jan2026.md",
+     "corpus/memos/vendor_diligence_selquor_quillmere.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2006,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/precision_hardware_and_advanced_fabrication_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 154.4,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_selquor_quillmere.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 424,
+    "variants": [],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/filings/bluefen_automata_q4_2025_results.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/press/selquor_robotics_soc2_type_ii_attestation.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Vireo-4 cobot arm",
+    "variants": [
+     "vireo4"
+    ],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/memos/bluefen_automata_account_review.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Thrennic Hardware": {
+   "hq_city": {
+    "value": "Pittsburgh",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/precision_hardware_and_advanced_fabrication_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2006,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/precision_hardware_and_advanced_fabrication_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 126.2,
+    "variants": [],
+    "category": "errata",
+    "valid_sources": [
+     "corpus/memos/thrennic_cfo_restatement_thread.txt"
+    ],
+    "superseded_sources": [
+     "corpus/filings/thrennic_hardware_annual_report_fy2025.txt"
+    ],
+    "superseded_value": 138.9
+   },
+   "headcount": {
+    "value": 1721,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/headcount_tracker_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/vendor_security_matrix_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Lynx-8 harmonic actuator",
+    "variants": [
+     "lynx8"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_thrennic_cadmoral.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Ulvaris Silicon": {
+   "hq_city": {
+    "value": "Bilbao",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/warehouse_and_logistics_robotics_landscape_jan2026.md",
+     "corpus/memos/vendor_diligence_korrowind_ulvaris.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 1996,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/warehouse_and_logistics_robotics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 167.1,
+    "variants": [],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/filings/carnath_semiconductor_q4_2025_results.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 531,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_korrowind_ulvaris.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/memos/carnath_semiconductor_account_review.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Gecko-4 edge AI SoC",
+    "variants": [
+     "gecko4"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_korrowind_ulvaris.txt",
+     "corpus/press/ulvaris_silicon_gecko4_launch.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Wendrake Industrial": {
+   "hq_city": {
+    "value": "Busan",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_wendrake_arvenque.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 1996,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/wendrake_industrial_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 172.9,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/wendrake_industrial_annual_report_fy2025.txt",
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 2086,
+    "variants": [],
+    "category": "errata",
+    "valid_sources": [
+     "corpus/memos/wendrake_hr_headcount_correction.txt"
+    ],
+    "superseded_sources": [
+     "corpus/filings/wendrake_industrial_annual_report_fy2025.txt"
+    ],
+    "superseded_value": 2392
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/press/wendrake_industrial_soc2_type_ii_attestation.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Caracal-5 edge AI SoC",
+    "variants": [
+     "caracal5"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/semiconductors_for_robotics_and_edge_ai_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Yorvessa Labs": {
+   "hq_city": {
+    "value": "Auckland",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_yorvessa_vossenkar.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2013,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/sensing_perception_and_photonics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 52.4,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_yorvessa_vossenkar.txt",
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 3487,
+    "variants": [],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/memos/mireweld_labs_account_review.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/spreadsheets/vendor_security_matrix_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Bittern-3 cobot arm",
+    "variants": [
+     "bittern3"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_yorvessa_vossenkar.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Zephrine Actuators": {
+   "hq_city": {
+    "value": "Krakow",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/zephrine_actuators_annual_report_fy2025.txt",
+     "corpus/industry_notes/semiconductors_for_robotics_and_edge_ai_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2000,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/zephrine_actuators_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 179.0,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/zephrine_actuators_annual_report_fy2025.txt",
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": "unverified",
+    "variants": [],
+    "category": "unverified",
+    "valid_sources": [],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_zephrine.txt",
+     "corpus/spreadsheets/vendor_security_matrix_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Jacana-5 machine-vision module",
+    "variants": [
+     "jacana5"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/semiconductors_for_robotics_and_edge_ai_landscape_jan2026.md",
+     "corpus/press/zephrine_actuators_jacana5_launch.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Cadmoral Devices": {
+   "hq_city": {
+    "value": "Turin",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/cadmoral_devices_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2009,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/cadmoral_devices_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": "unverified",
+    "variants": [],
+    "category": "unverified",
+    "valid_sources": [],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 3512,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/headcount_tracker_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_thrennic_cadmoral.txt",
+     "corpus/press/cadmoral_devices_soc2_type_ii_attestation.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Talon-9 solid-state lidar",
+    "variants": [
+     "talon9"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/press/cadmoral_devices_talon9_launch.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Delvantis Fabrication": {
+   "hq_city": {
+    "value": "Grenoble",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/semiconductors_for_robotics_and_edge_ai_landscape_jan2026.md",
+     "corpus/memos/vendor_diligence_oskaveth_delvantis.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2003,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/delvantis_fabrication_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 260.5,
+    "variants": [],
+    "category": "errata",
+    "valid_sources": [
+     "corpus/errata/revenue_survey_q4_2025_corrections.txt"
+    ],
+    "superseded_sources": [
+     "corpus/filings/delvantis_fabrication_annual_report_fy2025.txt",
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_value": 207.4
+   },
+   "headcount": {
+    "value": 2919,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/delvantis_fabrication_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/vendor_security_matrix_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Olingo-6 adaptive gripper",
+    "variants": [
+     "olingo6"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/semiconductors_for_robotics_and_edge_ai_landscape_jan2026.md",
+     "corpus/memos/vendor_diligence_oskaveth_delvantis.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Ferrowisp Robotics": {
+   "hq_city": {
+    "value": "Gothenburg",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/ferrowisp_robotics_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2007,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/filings/ferrowisp_robotics_annual_report_fy2025.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 124.9,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_gantrelle_ferrowisp.txt",
+     "corpus/spreadsheets/q4_2025_revenue_survey.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": "unverified",
+    "variants": [],
+    "category": "unverified",
+    "valid_sources": [],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": false,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/spreadsheets/vendor_security_matrix_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Tayra-6 servo drive",
+    "variants": [
+     "tayra6"
+    ],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_gantrelle_ferrowisp.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  },
+  "Gantrelle Microsystems": {
+   "hq_city": {
+    "value": "Tampere",
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_gantrelle_ferrowisp.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "founded_year": {
+    "value": 2016,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/industry_notes/sensing_perception_and_photonics_landscape_jan2026.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "q4_2025_revenue_musd": {
+    "value": 83.5,
+    "variants": [],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/memos/pellmont_devices_account_review.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "headcount": {
+    "value": 1204,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/memos/vendor_diligence_gantrelle_ferrowisp.txt",
+     "corpus/spreadsheets/headcount_tracker_2025.csv"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "soc2_certified": {
+    "value": true,
+    "variants": [],
+    "category": "plain",
+    "valid_sources": [
+     "corpus/press/gantrelle_microsystems_soc2_type_ii_attestation.md"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   },
+   "lead_product": {
+    "value": "Marlin-8 MEMS IMU",
+    "variants": [
+     "marlin8"
+    ],
+    "category": "rename",
+    "valid_sources": [
+     "corpus/memos/pellmont_devices_account_review.txt"
+    ],
+    "superseded_sources": [],
+    "superseded_value": null
+   }
+  }
+ }
+}

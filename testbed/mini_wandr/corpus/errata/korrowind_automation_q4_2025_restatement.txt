@@ -1,0 +1,6 @@
+ERRATUM / CORRECTION NOTICE
+Issued: 2026-02-25
+
+Korrowind Automation: Q4 2025 revenue was misstated in the FY2025 annual report as $100.3 million. The corrected Q4 2025 revenue is $87.3 million. This notice supersedes the earlier figure.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of functional-safety certification. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving harmonic reducers. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 45-day response times.

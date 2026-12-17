@@ -1,0 +1,63 @@
+ANNUAL REPORT - FISCAL YEAR ENDED DECEMBER 31, 2025
+
+WENDRAKE INDUSTRIAL
+
+Filed: 2026-02-03
+
+
+
+PART I - BUSINESS
+
+
+
+Wendrake Industrial (the "Company") designs and sells robotics and hardware products to industrial customers. The Company was incorporated in 1996. We also operate an engineering site in Vancouver.
+
+Channel checks suggest inventory at distributors fell by roughly 19% quarter over quarter, which should support pricing into the next cycle. Order intake in the motion control segment was uneven through the period, with 11% of bookings concentrated in the final six weeks. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 5% and 49%. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents.
+
+Products. Our portfolio includes the Tern-3 power-management IC (legacy) and related service contracts. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 75-day response times. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on. Pricing for bearings softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
+
+PART II - WORKFORCE
+
+As of December 31, 2025, we had 2,392 full-time employees. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving rare-earth magnets. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days.
+
+PART III - SELECTED FINANCIAL DATA
+
+Revenue for the fourth quarter of 2025 was $172.9 million, compared with $124.2 million in the fourth quarter of 2024 and $143.6 million in the third quarter of 2025. Full-year 2025 revenue was $619.1 million. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in intralogistics will struggle to fund the next generation of safety-rated speed monitoring.
+
+PART IV - RISK FACTORS
+
+## Risk factors
+
+Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2026. Insurance underwriters have begun to request export-control evidence before quoting product-liability cover for autonomous equipment. Open-source tooling around over-the-air updates matured noticeably, lowering the integration burden for small manufacturers. Channel checks suggest inventory at distributors fell by roughly 15% quarter over quarter, which should support pricing into the next cycle. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+Energy costs in the UK remained a drag on fabrication-heavy suppliers, adding an estimated 20% to unit cost. Management reiterated that component lead times for FPGAs have normalised, although spot pricing remained roughly 21% above pre-2022 levels. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 22% above pre-2022 levels. Open-source tooling around on-device inference matured noticeably, lowering the integration burden for small manufacturers. Standards bodies are expected to publish revised safety guidance for digital-twin simulation before the end of 2027. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Insurance underwriters have begun to request ISO 10218 evidence before quoting product-liability cover for autonomous equipment. Pilot deployments in the EU have moved faster than expected, though most remain below 9 units per site. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in intralogistics will struggle to fund the next generation of predictive maintenance. Management reiterated that component lead times for lidar emitters have normalised, although spot pricing remained roughly 9% above pre-2022 levels. Insurance underwriters have begun to request CE marking evidence before quoting product-liability cover for autonomous equipment. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs.
+
+Customer surveys continue to rank uptime, service coverage and vision-guided picking ahead of list price when shortlisting vendors. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 60 days. Pilot deployments in Southeast Asia have moved faster than expected, though most remain below 26 units per site. Gross margin commentary was cautious: freight, harmonic reducers costs and warranty reserves all moved against suppliers in the second half. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days.
+
+## Legal proceedings
+
+Energy costs in the EU remained a drag on fabrication-heavy suppliers, adding an estimated 23% to unit cost. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for CE marking paperwork. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
+
+Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for digital-twin simulation. Order intake in the machine vision segment was uneven through the period, with 26% of bookings concentrated in the final six weeks. Gross margin commentary was cautious: freight, power semiconductors costs and warranty reserves all moved against suppliers in the second half. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving encoders. Gross margin commentary was cautious: freight, power semiconductors costs and warranty reserves all moved against suppliers in the second half. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving lidar emitters.
+
+Standards bodies are expected to publish revised safety guidance for on-device inference before the end of 2027. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Customer surveys continue to rank uptime, service coverage and vision-guided picking ahead of list price when shortlisting vendors.
+
+## Risk factors
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 6% and 40%. Energy costs in South Korea remained a drag on fabrication-heavy suppliers, adding an estimated 24% to unit cost. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The regulatory picture in the UK continues to evolve, and procurement teams are budgeting extra time for export-control paperwork.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in machine vision will struggle to fund the next generation of over-the-air updates. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Management reiterated that component lead times for bearings have normalised, although spot pricing remained roughly 37% above pre-2022 levels. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers.
+
+## Customers
+
+Pricing for encoders softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Order intake in the semiconductor capital equipment segment was uneven through the period, with 18% of bookings concentrated in the final six weeks. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 75-day response times. Management reiterated that component lead times for power semiconductors have normalised, although spot pricing remained roughly 19% above pre-2022 levels. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 6% of sales. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Management reiterated that component lead times for encoders have normalised, although spot pricing remained roughly 18% above pre-2022 levels. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2026.
+
+## Risk factors
+
+The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. The regulatory picture in the UK continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Open-source tooling around digital-twin simulation matured noticeably, lowering the integration burden for small manufacturers. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving FPGAs. Gross margin commentary was cautious: freight, power semiconductors costs and warranty reserves all moved against suppliers in the second half.
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving lidar emitters. Customer surveys continue to rank uptime, service coverage and remote diagnostics ahead of list price when shortlisting vendors. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Pilot deployments in the EU have moved faster than expected, though most remain below 12 units per site. Open-source tooling around remote diagnostics matured noticeably, lowering the integration burden for small manufacturers. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Order intake in the collaborative robotics segment was uneven through the period, with 38% of bookings concentrated in the final six weeks.

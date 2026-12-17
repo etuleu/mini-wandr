@@ -1,0 +1,13 @@
+# Ruvenna Systems makes the Oncilla-3 machine-vision module its lead product
+
+*Press release - 2025-10-13*
+
+Ruvenna Systems today announced general availability of the Oncilla-3 machine-vision module, which becomes the company's lead product, succeeding the Plover-2 solid-state lidar. Interest from South Korea logistics operators picked up after two large retailers published automation targets for 2027. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment.
+
+Open-source tooling around fleet orchestration matured noticeably, lowering the integration burden for small manufacturers. Energy costs in the UK remained a drag on fabrication-heavy suppliers, adding an estimated 4% to unit cost. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving harmonic reducers. Order intake in the edge inference segment was uneven through the period, with 24% of bookings concentrated in the final six weeks. Standards bodies are expected to publish revised safety guidance for vision-guided picking before the end of 2026.
+
+## Quotes
+
+Standards bodies are expected to publish revised safety guidance for safety-rated speed monitoring before the end of 2027. The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for export-control paperwork. Order intake in the contract fabrication segment was uneven through the period, with 4% of bookings concentrated in the final six weeks. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Gross margin commentary was cautious: freight, bearings costs and warranty reserves all moved against suppliers in the second half. Interest from North America logistics operators picked up after two large retailers published automation targets for 2027.
+
+Energy costs in the EU remained a drag on fabrication-heavy suppliers, adding an estimated 14% to unit cost. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. Pricing for rare-earth magnets softened late in the year, and several buyers used the window to lock in twelve-month supply agreements. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of functional-safety certification. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 7% of sales.

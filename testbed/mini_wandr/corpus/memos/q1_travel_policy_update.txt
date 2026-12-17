@@ -1,0 +1,22 @@
+Subject: Q1 travel policy update
+
+From: marco.feld@procurement.example
+To: all@procurement.example
+Date: 2026-01-09
+
+The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 25% and 48%. Channel checks suggest inventory at distributors fell by roughly 25% quarter over quarter, which should support pricing into the next cycle. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 22% of sales.
+
+-----
+From: ines.carvalho@procurement.example
+To: all@procurement.example
+Date: 2026-01-10
+
+The regulatory picture in the EU continues to evolve, and procurement teams are budgeting extra time for ISO 13849 paperwork. Pilot deployments in Southeast Asia have moved faster than expected, though most remain below 30 units per site. Pricing for DRAM softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
+
+-----
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in motion control will struggle to fund the next generation of safety-rated speed monitoring. Gross margin commentary was cautious: freight, DRAM costs and warranty reserves all moved against suppliers in the second half. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 35% and 41%. Management reiterated that component lead times for FPGAs have normalised, although spot pricing remained roughly 33% above pre-2022 levels. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 25% and 52%.
+
+Gross margin commentary was cautious: freight, rare-earth magnets costs and warranty reserves all moved against suppliers in the second half. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on. Interest from Japan logistics operators picked up after two large retailers published automation targets for 2027. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+Open-source tooling around functional-safety certification matured noticeably, lowering the integration burden for small manufacturers. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 27% and 40%. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 35% of sales. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Gross margin commentary was cautious: freight, FPGAs costs and warranty reserves all moved against suppliers in the second half.

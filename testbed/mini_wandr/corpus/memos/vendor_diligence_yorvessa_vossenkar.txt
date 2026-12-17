@@ -1,0 +1,31 @@
+Subject: Vendor diligence notes
+
+From: dana.oyelaran@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-07
+
+Notes on Yorvessa Labs. I visited Yorvessa Labs's headquarters in Auckland last month; the facility tour was useful. Per their CFO, Yorvessa Labs's Q4 2025 revenue came in at $52.4 million. Their lead product is the Bittern-3 cobot arm, which is what we would be buying. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Energy costs in North America remained a drag on fabrication-heavy suppliers, adding an estimated 35% to unit cost. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days.
+
+-----
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-09
+
+Notes on Vossenkar Dynamics. Their HR lead confirmed Vossenkar Dynamics had 232 full-time employees at year-end 2025. Their lead product is the Avocet-2 MEMS IMU, which is what we would be buying. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 10% and 64%. Customer surveys continue to rank uptime, service coverage and safety-rated speed monitoring ahead of list price when shortlisting vendors. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 15% and 43%.
+
+-----
+From: ines.carvalho@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-30
+
+Thanks - filing these with the review packet. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving harmonic reducers. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times.
+
+-----
+
+Customer surveys continue to rank uptime, service coverage and safety-rated speed monitoring ahead of list price when shortlisting vendors. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 4% of sales. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 28% of sales. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving lidar emitters. Interest from South Korea logistics operators picked up after two large retailers published automation targets for 2027.
+
+## Supply chain
+
+Interest from Taiwan logistics operators picked up after two large retailers published automation targets for 2027. Channel checks suggest inventory at distributors fell by roughly 13% quarter over quarter, which should support pricing into the next cycle. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Insurance underwriters have begun to request ISO 13849 evidence before quoting product-liability cover for autonomous equipment. Capital expenditure plans for 2026 point to continued investment in test automation and reliability labs. Management reiterated that component lead times for lidar emitters have normalised, although spot pricing remained roughly 32% above pre-2022 levels.
+
+Analysts we spoke with expect consolidation, arguing that sub-scale vendors in intralogistics will struggle to fund the next generation of functional-safety certification. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in contract fabrication will struggle to fund the next generation of over-the-air updates. Standards bodies are expected to publish revised safety guidance for over-the-air updates before the end of 2027. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Capital expenditure plans for 2027 point to continued investment in test automation and reliability labs. Interest from the EU logistics operators picked up after two large retailers published automation targets for 2027.

@@ -1,0 +1,17 @@
+# Cadmoral Devices completes SOC 2 Type II examination
+
+*Press release - 2025-07-20*
+
+Cadmoral Devices announced that it has received an unqualified SOC 2 Type II attestation report covering security and availability. Energy costs in South Korea remained a drag on fabrication-heavy suppliers, adding an estimated 18% to unit cost. Order intake in the intralogistics segment was uneven through the period, with 6% of bookings concentrated in the final six weeks. Several integrators noted that customers now ask for safety-rated speed monitoring as a baseline requirement rather than an optional add-on.
+
+Pilot deployments in South Korea have moved faster than expected, though most remain below 18 units per site. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving FPGAs. Order intake in the collaborative robotics segment was uneven through the period, with 27% of bookings concentrated in the final six weeks. Interest from North America logistics operators picked up after two large retailers published automation targets for 2027. Customer surveys continue to rank uptime, service coverage and vision-guided picking ahead of list price when shortlisting vendors.
+
+The share of revenue from recurring software and service contracts rose for most vendors, typically to between 23% and 40%. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving image sensors. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives.
+
+Management reiterated that component lead times for FPGAs have normalised, although spot pricing remained roughly 32% above pre-2022 levels. Management reiterated that component lead times for lidar emitters have normalised, although spot pricing remained roughly 14% above pre-2022 levels. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Interest from North America logistics operators picked up after two large retailers published automation targets for 2027.
+
+The regulatory picture in the Nordics continues to evolve, and procurement teams are budgeting extra time for ISO 10218 paperwork. Management reiterated that component lead times for DRAM have normalised, although spot pricing remained roughly 33% above pre-2022 levels. Energy costs in North America remained a drag on fabrication-heavy suppliers, adding an estimated 24% to unit cost. Order intake in the precision optics segment was uneven through the period, with 7% of bookings concentrated in the final six weeks.
+
+## Security programme
+
+Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Energy costs in the Nordics remained a drag on fabrication-heavy suppliers, adding an estimated 18% to unit cost. Management reiterated that component lead times for image sensors have normalised, although spot pricing remained roughly 16% above pre-2022 levels. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 90 days. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for safety-rated speed monitoring. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.

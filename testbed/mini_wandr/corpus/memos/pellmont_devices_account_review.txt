@@ -1,0 +1,32 @@
+Subject: Pellmont Devices account review
+
+From: ines.carvalho@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-14
+
+Account review for Pellmont Devices. Their lead product is the Marlin-8 MEMS IMU, which is what we would be buying. Per their CFO, Pellmont Devices's Q4 2025 revenue came in at $83.5 million. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 25% of sales. Sell-side estimates for 2026 were trimmed slightly after mixed guidance from two large incumbents. Trade-compliance reviews delayed a number of cross-border shipments, mostly involving FPGAs.
+
+-----
+From: tom.beckwith@procurement.example
+To: vendor-review@procurement.example
+Date: 2026-01-15
+
+Noted. Channel checks suggest inventory at distributors fell by roughly 12% quarter over quarter, which should support pricing into the next cycle. Energy costs in Taiwan remained a drag on fabrication-heavy suppliers, adding an estimated 13% to unit cost.
+
+-----
+
+Several vendors restructured their reseller agreements, shifting from volume rebates to service-level incentives. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 75 days. Customer concentration remains a risk; for many smaller vendors the top three accounts exceed 31% of sales. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents.
+
+A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 90-day response times. Channel checks suggest inventory at distributors fell by roughly 25% quarter over quarter, which should support pricing into the next cycle. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. Analysts we spoke with expect consolidation, arguing that sub-scale vendors in intralogistics will struggle to fund the next generation of on-device inference.
+
+## Supply chain
+
+Management reiterated that component lead times for bearings have normalised, although spot pricing remained roughly 11% above pre-2022 levels. Sell-side estimates for 2027 were trimmed slightly after mixed guidance from two large incumbents. A recurring theme in interviews was the shortage of field-service technicians, with some vendors quoting 120-day response times. Pilot deployments in North America have moved faster than expected, though most remain below 5 units per site. Pilot deployments in Germany have moved faster than expected, though most remain below 7 units per site. Interest from Germany logistics operators picked up after two large retailers published automation targets for 2027.
+
+Customer surveys continue to rank uptime, service coverage and vision-guided picking ahead of list price when shortlisting vendors. The share of revenue from recurring software and service contracts rose for most vendors, typically to between 24% and 48%. We caution readers that figures quoted from trade-show conversations are indicative only and were not independently verified. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 120 days. Several integrators noted that customers now ask for fleet orchestration as a baseline requirement rather than an optional add-on.
+
+Gross margin commentary was cautious: freight, PCB substrates costs and warranty reserves all moved against suppliers in the second half. Engineering teams across the sector report that firmware validation, not hardware, is now the gating item for remote diagnostics. Order intake in the precision optics segment was uneven through the period, with 30% of bookings concentrated in the final six weeks. Standards bodies are expected to publish revised safety guidance for functional-safety certification before the end of 2026.
+
+## Operating environment
+
+Trade-compliance reviews delayed a number of cross-border shipments, mostly involving rare-earth magnets. Order intake in the semiconductor capital equipment segment was uneven through the period, with 16% of bookings concentrated in the final six weeks. Customer surveys continue to rank uptime, service coverage and functional-safety certification ahead of list price when shortlisting vendors. Interest from Southeast Asia logistics operators picked up after two large retailers published automation targets for 2027. Channel checks suggest inventory at distributors fell by roughly 14% quarter over quarter, which should support pricing into the next cycle. The working-capital cycle lengthened modestly as larger customers pushed payment terms out to 45 days. Pricing for image sensors softened late in the year, and several buyers used the window to lock in twelve-month supply agreements.
