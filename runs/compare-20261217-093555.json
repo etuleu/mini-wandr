@@ -1,0 +1,116 @@
+[
+  {
+    "mode": "single",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "agents": 1,
+    "rundir": "/workspace/edge-harness/runs/20261217-092557-single",
+    "tests_total": 35,
+    "tests_passed": 35,
+    "initial_passed": 15,
+    "still_failing": [],
+    "wall_seconds": 154.5,
+    "llm_calls": 17,
+    "prompt_tokens": 243522,
+    "completion_tokens": 11798,
+    "total_tokens": 255320,
+    "cost_usd": 0.006,
+    "tool_calls": 33,
+    "file_edits": 17,
+    "test_runs": 6,
+    "files_changed": [
+      "coords.py",
+      "evaluator.py",
+      "graph.py",
+      "parser.py",
+      "sheet.py"
+    ],
+    "files_created": [],
+    "files_identical_to_reference": [
+      "coords.py",
+      "parser.py"
+    ],
+    "stop_reason": "done",
+    "turns": 17
+  },
+  {
+    "mode": "hierarchy",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "agents": 1,
+    "rundir": "/workspace/edge-harness/runs/20261217-092557-hierarchy",
+    "tests_total": 35,
+    "tests_passed": 35,
+    "initial_passed": 15,
+    "still_failing": [],
+    "wall_seconds": 597.5,
+    "llm_calls": 86,
+    "prompt_tokens": 819148,
+    "completion_tokens": 38916,
+    "total_tokens": 858064,
+    "cost_usd": 0.021,
+    "tool_calls": 103,
+    "file_edits": 28,
+    "test_runs": 34,
+    "files_changed": [
+      "coords.py",
+      "evaluator.py",
+      "graph.py",
+      "parser.py",
+      "sheet.py"
+    ],
+    "files_created": [
+      "scratch_debug.py",
+      "scratch_test_dbg.py"
+    ],
+    "files_identical_to_reference": [
+      "coords.py",
+      "parser.py",
+      "sheet.py"
+    ],
+    "stop_reason": "done",
+    "manager_turns": 9,
+    "delegations": 4
+  },
+  {
+    "mode": "edge",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "agents": 3,
+    "rundir": "/workspace/edge-harness/runs/20261217-092557-edge",
+    "tests_total": 35,
+    "tests_passed": 35,
+    "initial_passed": 15,
+    "still_failing": [],
+    "wall_seconds": 268.5,
+    "llm_calls": 98,
+    "prompt_tokens": 1194835,
+    "completion_tokens": 57808,
+    "total_tokens": 1252643,
+    "cost_usd": 0.03694,
+    "tool_calls": 205,
+    "file_edits": 12,
+    "test_runs": 34,
+    "files_changed": [
+      "coords.py",
+      "evaluator.py",
+      "graph.py",
+      "parser.py",
+      "sheet.py"
+    ],
+    "files_created": [],
+    "files_identical_to_reference": [
+      "coords.py",
+      "parser.py",
+      "sheet.py"
+    ],
+    "stop_reason": "all tests pass",
+    "episodes": 11,
+    "board": {
+      "items_total": 20,
+      "items_seeded": 20,
+      "items_by_agents": 0,
+      "items_resolved": 20,
+      "items_obsolete": 0,
+      "items_open": 0,
+      "observations": 23
+    }
+  }
+]

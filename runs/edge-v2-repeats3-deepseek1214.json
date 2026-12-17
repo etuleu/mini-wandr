@@ -1,0 +1,209 @@
+{
+  "note": "edge v2 (Hydra-style comms) 3 sequential repeats, DeepSeek-V4.1-Flash-1214 on DeepInfra, 11:55-11:59 PST",
+  "runs": [
+    {
+      "mode": "edge",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "agents": 3,
+      "rundir": "/workspace/edge-harness/runs/20261217-115518-edge",
+      "tests_total": 35,
+      "tests_passed": 35,
+      "initial_passed": 15,
+      "still_failing": [],
+      "wall_seconds": 73.3,
+      "llm_calls": 26,
+      "prompt_tokens": 330623,
+      "completion_tokens": 17307,
+      "total_tokens": 347930,
+      "cost_usd": 0.01135,
+      "tool_calls": 51,
+      "file_edits": 12,
+      "test_runs": 10,
+      "files_changed": [
+        "coords.py",
+        "evaluator.py",
+        "graph.py",
+        "parser.py",
+        "sheet.py"
+      ],
+      "files_created": [],
+      "files_identical_to_reference": [
+        "coords.py",
+        "parser.py",
+        "sheet.py"
+      ],
+      "stop_reason": "all tests pass",
+      "episodes": 3,
+      "board": {
+        "items_total": 20,
+        "items_seeded": 20,
+        "items_by_agents": 0,
+        "items_resolved": 20,
+        "items_obsolete": 0,
+        "items_open": 0,
+        "observations": 1
+      },
+      "comm": {
+        "peer_messages": 1,
+        "inbox_deliveries": 5,
+        "messages_delivered": 2,
+        "updates_delivered": 10
+      },
+      "analysis": {
+        "peer_messages": 1,
+        "inbox_deliveries": 5,
+        "messages_delivered": 2,
+        "updates_delivered": 10,
+        "first_all_pass_s": 62.019,
+        "tail_after_all_pass_s": 11.5,
+        "transcript_reads": 1,
+        "agent_stops": {
+          "stopped": 3
+        },
+        "edits_by_agent": {
+          "edge-1": 12
+        }
+      }
+    },
+    {
+      "mode": "edge",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "agents": 3,
+      "rundir": "/workspace/edge-harness/runs/20261217-115632-edge",
+      "tests_total": 35,
+      "tests_passed": 35,
+      "initial_passed": 15,
+      "still_failing": [],
+      "wall_seconds": 89.7,
+      "llm_calls": 44,
+      "prompt_tokens": 609064,
+      "completion_tokens": 20564,
+      "total_tokens": 629628,
+      "cost_usd": 0.01581,
+      "tool_calls": 81,
+      "file_edits": 12,
+      "test_runs": 20,
+      "files_changed": [
+        "coords.py",
+        "evaluator.py",
+        "graph.py",
+        "parser.py",
+        "sheet.py"
+      ],
+      "files_created": [],
+      "files_identical_to_reference": [
+        "coords.py",
+        "parser.py",
+        "sheet.py"
+      ],
+      "stop_reason": "all tests pass",
+      "episodes": 5,
+      "board": {
+        "items_total": 21,
+        "items_seeded": 20,
+        "items_by_agents": 1,
+        "items_resolved": 20,
+        "items_obsolete": 0,
+        "items_open": 1,
+        "observations": 6
+      },
+      "comm": {
+        "peer_messages": 1,
+        "inbox_deliveries": 11,
+        "messages_delivered": 1,
+        "updates_delivered": 21
+      },
+      "analysis": {
+        "peer_messages": 1,
+        "inbox_deliveries": 11,
+        "messages_delivered": 1,
+        "updates_delivered": 21,
+        "first_all_pass_s": 79.843,
+        "tail_after_all_pass_s": 10.1,
+        "transcript_reads": 5,
+        "agent_stops": {
+          "max turns": 2,
+          "stopped": 3
+        },
+        "edits_by_agent": {
+          "edge-2": 9,
+          "edge-3": 2,
+          "edge-1": 1
+        }
+      }
+    },
+    {
+      "mode": "edge",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "agents": 3,
+      "rundir": "/workspace/edge-harness/runs/20261217-115802-edge",
+      "tests_total": 35,
+      "tests_passed": 35,
+      "initial_passed": 15,
+      "still_failing": [],
+      "wall_seconds": 78.5,
+      "llm_calls": 30,
+      "prompt_tokens": 381129,
+      "completion_tokens": 16090,
+      "total_tokens": 397219,
+      "cost_usd": 0.01072,
+      "tool_calls": 63,
+      "file_edits": 12,
+      "test_runs": 13,
+      "files_changed": [
+        "coords.py",
+        "evaluator.py",
+        "graph.py",
+        "parser.py",
+        "sheet.py"
+      ],
+      "files_created": [],
+      "files_identical_to_reference": [
+        "coords.py",
+        "graph.py",
+        "parser.py",
+        "sheet.py"
+      ],
+      "stop_reason": "all tests pass",
+      "episodes": 4,
+      "board": {
+        "items_total": 20,
+        "items_seeded": 20,
+        "items_by_agents": 0,
+        "items_resolved": 20,
+        "items_obsolete": 0,
+        "items_open": 0,
+        "observations": 4
+      },
+      "comm": {
+        "peer_messages": 0,
+        "inbox_deliveries": 8,
+        "messages_delivered": 0,
+        "updates_delivered": 14
+      },
+      "analysis": {
+        "peer_messages": 0,
+        "inbox_deliveries": 8,
+        "messages_delivered": 0,
+        "updates_delivered": 14,
+        "first_all_pass_s": 60.116,
+        "tail_after_all_pass_s": 18.7,
+        "transcript_reads": 0,
+        "agent_stops": {
+          "max turns": 1,
+          "stopped": 3
+        },
+        "edits_by_agent": {
+          "edge-3": 12
+        }
+      }
+    }
+  ],
+  "means": {
+    "wall_seconds": 80.5,
+    "total_tokens": 458259,
+    "llm_calls": 33.3,
+    "cost_usd": 0.01263,
+    "first_all_pass_s": 67.3
+  }
+}

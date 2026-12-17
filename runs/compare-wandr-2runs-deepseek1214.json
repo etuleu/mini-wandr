@@ -1,0 +1,153 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "budgets": {
+    "max_tokens": 3000000,
+    "max_turns": 150,
+    "max_seconds": 900,
+    "agents": 3,
+    "edge_episode_turns": 15
+  },
+  "runs": {
+    "r1_llm_timeout_120": [
+      {
+        "wandr_score": 0.5,
+        "normalized_score": 0.0,
+        "correct_verified": 0,
+        "wrong_value": 0,
+        "right_value_wrong_citation": 0,
+        "hallucinated_unverified": 0,
+        "errata_caught": 0,
+        "renames_caught": 0,
+        "entities_submitted": 0,
+        "wall_seconds": 1121.3,
+        "total_tokens": 1805151,
+        "llm_calls": 31,
+        "cost_usd": 0.03706,
+        "stop_reason": "time budget",
+        "rundir": "/workspace/edge-harness/runs/20261217-132756-wandr-single",
+        "mode": "single"
+      },
+      {
+        "wandr_score": 0.8667,
+        "normalized_score": 0.7857,
+        "correct_verified": 88,
+        "wrong_value": 0,
+        "right_value_wrong_citation": 0,
+        "hallucinated_unverified": 0,
+        "errata_caught": 3,
+        "renames_caught": 8,
+        "entities_submitted": 16,
+        "wall_seconds": 732.9,
+        "total_tokens": 3049231,
+        "llm_calls": 111,
+        "cost_usd": 0.07226,
+        "stop_reason": "token budget",
+        "rundir": "/workspace/edge-harness/runs/20261217-132756-wandr-hierarchy",
+        "mode": "hierarchy"
+      },
+      {
+        "wandr_score": 0.9667,
+        "normalized_score": 1.0,
+        "correct_verified": 112,
+        "wrong_value": 0,
+        "right_value_wrong_citation": 0,
+        "hallucinated_unverified": 0,
+        "errata_caught": 6,
+        "renames_caught": 10,
+        "entities_submitted": 20,
+        "wall_seconds": 244.1,
+        "total_tokens": 2991104,
+        "llm_calls": 167,
+        "cost_usd": 0.05183,
+        "stop_reason": "all companies submitted",
+        "rundir": "/workspace/edge-harness/runs/20261217-132756-wandr-edge",
+        "mode": "edge"
+      }
+    ],
+    "r2_llm_timeout_300": [
+      {
+        "wandr_score": 0.5458,
+        "normalized_score": 0.0982,
+        "correct_verified": 11,
+        "wrong_value": 0,
+        "right_value_wrong_citation": 0,
+        "hallucinated_unverified": 0,
+        "errata_caught": 0,
+        "renames_caught": 0,
+        "entities_submitted": 2,
+        "wall_seconds": 964.4,
+        "total_tokens": 2031115,
+        "llm_calls": 31,
+        "cost_usd": 0.04548,
+        "stop_reason": "time budget",
+        "rundir": "/workspace/edge-harness/runs/20261217-134732-wandr-single",
+        "mode": "single"
+      },
+      {
+        "wandr_score": 0.5,
+        "normalized_score": 0.0,
+        "correct_verified": 0,
+        "wrong_value": 0,
+        "right_value_wrong_citation": 0,
+        "hallucinated_unverified": 0,
+        "errata_caught": 0,
+        "renames_caught": 0,
+        "entities_submitted": 0,
+        "wall_seconds": 398.8,
+        "total_tokens": 3092963,
+        "llm_calls": 84,
+        "cost_usd": 0.04622,
+        "stop_reason": "token budget",
+        "rundir": "/workspace/edge-harness/runs/20261217-134732-wandr-hierarchy",
+        "mode": "hierarchy"
+      },
+      {
+        "wandr_score": 0.9667,
+        "normalized_score": 1.0,
+        "correct_verified": 112,
+        "wrong_value": 0,
+        "right_value_wrong_citation": 0,
+        "hallucinated_unverified": 0,
+        "errata_caught": 6,
+        "renames_caught": 10,
+        "entities_submitted": 20,
+        "wall_seconds": 330.8,
+        "total_tokens": 2889705,
+        "llm_calls": 163,
+        "cost_usd": 0.05096,
+        "stop_reason": "all companies submitted",
+        "rundir": "/workspace/edge-harness/runs/20261217-134732-wandr-edge",
+        "mode": "edge"
+      }
+    ]
+  },
+  "mean": {
+    "single": {
+      "wandr_score": 0.5229,
+      "correct_verified": 5.5,
+      "entities_submitted": 1,
+      "wall_seconds": 1042.85,
+      "total_tokens": 1918133,
+      "llm_calls": 31,
+      "cost_usd": 0.0413
+    },
+    "hierarchy": {
+      "wandr_score": 0.6834,
+      "correct_verified": 44,
+      "entities_submitted": 8,
+      "wall_seconds": 565.85,
+      "total_tokens": 3071097,
+      "llm_calls": 97.5,
+      "cost_usd": 0.0592
+    },
+    "edge": {
+      "wandr_score": 0.9667,
+      "correct_verified": 112,
+      "entities_submitted": 20,
+      "wall_seconds": 287.45,
+      "total_tokens": 2940404.5,
+      "llm_calls": 165,
+      "cost_usd": 0.0514
+    }
+  }
+}

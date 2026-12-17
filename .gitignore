@@ -2,7 +2,8 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
-runs/
+runs/*
+!runs/*.json
 _backup_pre_wandr/
 .peer_transcripts/
 *.log

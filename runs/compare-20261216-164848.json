@@ -1,0 +1,154 @@
+[
+  {
+    "mode": "single",
+    "model": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
+    "agents": 1,
+    "rundir": "/workspace/edge-harness/runs/20261216-164356-single",
+    "tests_total": 35,
+    "tests_passed": 26,
+    "initial_passed": 15,
+    "still_failing": [
+      "test_chain_recalculates_in_order",
+      "test_cycle_clears_when_broken",
+      "test_error_propagates_from_right",
+      "test_if_only_evaluates_chosen_branch",
+      "test_less_equal_comparison",
+      "test_no_phantom_cycle_after_overwrite",
+      "test_not_equal",
+      "test_range_dependency_updates",
+      "test_self_reference_is_cycle"
+    ],
+    "wall_seconds": 141.4,
+    "llm_calls": 40,
+    "prompt_tokens": 607986,
+    "completion_tokens": 4837,
+    "total_tokens": 612823,
+    "cost_usd": 0.07329,
+    "tool_calls": 40,
+    "file_edits": 15,
+    "test_runs": 8,
+    "files_changed": [
+      "coords.py",
+      "evaluator.py",
+      "parser.py",
+      "sheet.py"
+    ],
+    "files_created": [
+      "debug.py",
+      "debug_run.py",
+      "debug_test.py",
+      "main.py"
+    ],
+    "files_identical_to_reference": [
+      "coords.py"
+    ],
+    "stop_reason": "token budget",
+    "turns": 40,
+    "rescored_note": "rescored on tests/ only (stray root test_*.py files excluded)"
+  },
+  {
+    "mode": "hierarchy",
+    "model": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
+    "agents": 1,
+    "rundir": "/workspace/edge-harness/runs/20261216-164356-hierarchy",
+    "tests_total": 35,
+    "tests_passed": 26,
+    "initial_passed": 15,
+    "still_failing": [
+      "test_chain_recalculates_in_order",
+      "test_cycle_clears_when_broken",
+      "test_error_propagates_from_right",
+      "test_if_only_evaluates_chosen_branch",
+      "test_less_equal_comparison",
+      "test_no_phantom_cycle_after_overwrite",
+      "test_not_equal",
+      "test_range_dependency_updates",
+      "test_self_reference_is_cycle"
+    ],
+    "wall_seconds": 291.5,
+    "llm_calls": 75,
+    "prompt_tokens": 592167,
+    "completion_tokens": 8782,
+    "total_tokens": 600949,
+    "cost_usd": 0.0786,
+    "tool_calls": 73,
+    "file_edits": 15,
+    "test_runs": 33,
+    "files_changed": [
+      "coords.py",
+      "evaluator.py",
+      "parser.py"
+    ],
+    "files_created": [
+      "debug_run.py",
+      "debug_test.py",
+      "debug_test2.py",
+      "direct_test.py",
+      "exact_test.py",
+      "exact_test2.py",
+      "manual_test.py",
+      "run_debug.py"
+    ],
+    "files_identical_to_reference": [
+      "coords.py"
+    ],
+    "stop_reason": "token budget",
+    "manager_turns": 6,
+    "delegations": 3,
+    "rescored_note": "rescored on tests/ only (stray root test_*.py files excluded)"
+  },
+  {
+    "mode": "edge",
+    "model": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
+    "agents": 3,
+    "rundir": "/workspace/edge-harness/runs/20261216-164356-edge",
+    "tests_total": 35,
+    "tests_passed": 23,
+    "initial_passed": 15,
+    "still_failing": [
+      "test_avg_of_empty_range_is_div0",
+      "test_avg_skips_text_and_blanks",
+      "test_chain_recalculates_in_order",
+      "test_concat_formats_numbers",
+      "test_cycle_clears_when_broken",
+      "test_error_propagates_from_right",
+      "test_if_only_evaluates_chosen_branch",
+      "test_less_equal_comparison",
+      "test_no_phantom_cycle_after_overwrite",
+      "test_not_equal",
+      "test_range_dependency_updates",
+      "test_self_reference_is_cycle"
+    ],
+    "wall_seconds": 168.1,
+    "llm_calls": 123,
+    "prompt_tokens": 609681,
+    "completion_tokens": 7213,
+    "total_tokens": 616894,
+    "cost_usd": 0.08721,
+    "tool_calls": 123,
+    "file_edits": 5,
+    "test_runs": 39,
+    "files_changed": [
+      "coords.py",
+      "parser.py"
+    ],
+    "files_created": [
+      "test_col_index.py"
+    ],
+    "files_identical_to_reference": [
+      "coords.py"
+    ],
+    "stop_reason": "token budget",
+    "episodes": 11,
+    "board": {
+      "items_total": 20,
+      "items_seeded": 20,
+      "items_by_agents": 0,
+      "items_resolved": 8,
+      "items_obsolete": 0,
+      "items_open": 12,
+      "observations": 4
+    },
+    "rescored_note": "rescored on tests/ only (stray root test_*.py files excluded)"
+  }
+]
